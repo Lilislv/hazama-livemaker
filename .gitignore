@@ -1,0 +1,12 @@
+/target/
+/dist/
+/android/
+/assets/game/
+/assets/hd-pack/
+/assets/movies-hd/
+/hazama-save/
+*.pak
+*.pak.old
+*.zip
+*.7z
+*.tar.gz

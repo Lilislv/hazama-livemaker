@@ -1,0 +1,751 @@
+asset	ext	w	h	duration	clips	tracks	peak	last	empty_frames	cues	fired	flags	missing_clips	missing_ids	track_start_end	literal_sites	reads	run_count	sources	runs
+R0544	lcm	255	480	180	4	2	2	2	0	0	0	overlap,sameStart	0			2	-	0	000021E2:211:176,000021E2:211:355	
+R0555	lcm	390	520	190	4	1	1	1	0	0	0	overlap,sameStart	0			3	S	1	0000107B:11:4861,0000107B:11:5001,0000107B:11:6335	0000107B
+R0556	lcm	380	520	183	4	1	1	1	0	0	0	overlap,sameStart	0			3	S	1	0000107B:11:4924,0000107B:11:5193,0000107B:11:6380	0000107B
+R0579	lcm	571	874	224	39	4	3	3	0	0	0	move,opacity,overlap,sameStart	1	U003	1/0/224	0	-	0		
+R0580	lcm	571	874	224	39	4	3	3	0	0	0	move,opacity,overlap,sameStart	1	U004	1/0/224	0	-	0		
+R0581	lcm	571	874	28	14	3	2	2	0	0	0	move	1	U003	1/0/28	0	-	0		
+R0583	lcm	552	600	224	40	5	2	2	0	0	0	move,opacity,overlap,sameStart	7	U005,U006,U007	1/0/224,3/120/122,3/122/130,3/130/132,4/122/124,4/124/128,4/128/130	0	-	0		
+R0584	lcm	552	600	224	41	6	2	2	0	0	0	move,opacity,overlap,sameStart	8	U005,U006,U007,U008	1/0/224,3/120/122,3/122/130,3/130/132,4/122/124,4/124/128,4/128/130,6/0/224	0	-	0		
+R0599	lcm	629	769	192	33	3	3	3	0	0	0	move,overlap,sameStart	0			0	-	0		
+R0600	lcm	705	540	108	20	3	3	3	0	0	0	overlap,sameStart	0			0	-	0		
+R0601	lcm	800	540	143	18	1	1	1	0	0	0	gap,overlap,sameStart	0			0	-	0		
+R0603	lcm	629	769	192	33	3	3	3	0	0	0	move,overlap,sameStart	0			0	-	0		
+R0606	lcm	629	769	80	28	3	3	3	0	0	0	gap,move,overlap,sameStart	0			0	-	0		
+R0617	lcm	520	540	186	30	2	2	2	0	0	0	move,overlap,sameStart	0			0	-	0		
+R0623	lcm	520	540	232	2	1	1	1	0	0	0	move	0			0	-	0		
+R0630	lcm	784	540	68	9	1	0	0	69	0	0	gap,overlap	9	U009,U010,U011	2/0/20,2/20/23,2/23/26,2/26/29,2/29/40,2/32/35,2/35/38,2/38/41,2/58/68	0	-	0		
+R0633	lcm	708	540	116	21	2	0	0	117	0	0	gap,opacity,overlap,sameStart	21	U012,U013,U014,U015,U016,U017,U018	1/0/50,1/52/54,1/60/62,1/68/70,1/96/98,1/98/100,1/104/106,1/106/108,1/112/114,1/114/116,2/48/50,2/56/58,2/64/66,2/72/74,2/74/100,2/92/94,2/92/94,2/100/102,2/102/104,2/108/110,2/110/112	0	-	0		
+R0669	lcm	319	540	180	4	2	2	2	0	0	0	overlap,sameStart	0			0	-	0		
+R0678	lcm	400	1638	180	4	2	2	2	0	0	0		0			1	S	1	000005C1:21:516	000005C1
+R0683	lcm	400	540	180	4	2	2	2	0	0	0	gap	0			1	S	1	000005C1:21:5419	000005C1
+R0686	lcm	400	540	180	3	2	2	2	0	0	0	overlap,sameStart	0			0	-	0		
+R0689	lcm	960	1638	180	5	3	3	3	0	0	0	rectangle	0			0	-	0		
+R0690	lcm	960	540	180	2	2	2	2	0	0	0	rectangle	0			0	-	0		
+R0691	lcm	960	540	180	5	3	3	3	0	0	0	gap	0			0	-	0		
+R0692	lcm	960	540	180	2	2	2	2	0	0	0		0			0	-	0		
+R0713	lcm	960	1440	160	20	3	3	3	0	0	0	gap,move,overlap,sameStart	0			1	S	1	000005D6:11:3425	000005D6
+R0718	lcm	960	540	180	5	3	3	3	0	0	0		0			0	-	0		
+R0719	lcm	960	540	180	3	3	3	3	0	0	0		0			0	-	0		
+R0720	lcm	366	540	180	4	2	2	2	0	0	0		0			2	-	0	0000034C:23:149,0000034C:23:238	
+R0726	lcm	640	540	190	44	2	2	2	0	0	0	gap,overlap,sameStart	0			1	S	1	00000564:11:4856	00000564
+R0735	lcm	640	540	19	4	1	1	1	0	0	0	gap,overlap	0			1	S	1	00000564:11:4838	00000564
+R0736	lcm	960	540	19	6	3	3	3	0	0	0	gap,overlap	0			0	-	0		
+R0737	lcm	960	540	190	46	4	4	4	0	0	0	gap,overlap,sameStart	0			0	-	0		
+R0753	lcm	960	540	224	15	7	7	7	0	0	0	gap,move,nonuniform,overlap,rectangle,sameStart	0			1	S	1	00000460:11:942	00000460
+R0755	lcm	507	743	183	33	2	2	2	0	0	0	move,overlap,sameStart	0			2	S	1	00000460:11:1271,00000460:11:189	00000460
+R0756	lcm	820	540	134	9	1	1	1	0	0	0	gap,overlap,sameStart	0			1	S	1	00000460:11:7	00000460
+R0757	lcm	507	743	183	33	2	2	2	0	0	0	move,overlap,sameStart	0			2	S	1	00000460:11:12,00000460:11:1233	00000460
+R0758	lcm	900	540	92	11	1	1	1	2	0	0	gap,overlap,sameStart,zeroLength	0			1	S	1	00000460:11:10	00000460
+R0776	lcm	960	540	60	5	3	3	3	0	1	1	opacity,rectangle	0			2	SLC	5	00000488:52:4,00000EDF:234:443	00000488,live_chapter_manual,live_chapter_read_only,live_chapter_skip,slots_chapter_manual
+R0779	lcm	960	540	1	2	2	2	2	0	0	0	move,rectangle	0			0	-	0		
+R0780	lcm	960	540	1	2	2	2	2	0	0	0	move,rectangle	0			0	-	0		
+R0781	lcm	960	540	181	9	2	2	2	0	0	0	gap,overlap,sameStart	0			1	S	1	0000050E:11:3946	0000050E
+R0785	lcm	960	540	180	4	2	2	2	0	0	0	overlap,sameStart	0			2	S	1	0000050E:11:4054,0000050E:11:4216	0000050E
+R0789	lcm	960	943	180	3	3	3	3	0	0	0		0			2	S	1	0000034C:17:147,0000034C:17:238	0000034C
+R0794	lcm	960	540	32	9	2	2	2	0	0	0	move	0			1	S	1	0000020D:11:1987	0000020D
+R0816	lcm	960	960	144	59	5	5	5	0	0	0	gap,opacity,overlap,sameStart	0			2	S	1	0000242E:11:4437,0000242E:11:5031	0000242E
+R0827	lcm	960	540	168	28	3	3	3	0	0	0	gap,move,overlap,sameStart	0			2	S	1	0000242E:11:3183,0000242E:11:3260	0000242E
+R0832	lcm	960	540	240	10	4	4	4	0	0	0	gap,opacity,overlap,sameStart	0			0	-	0		
+R0834	lcm	960	540	93	4	3	3	3	0	0	0	opacity	0			0	-	0		
+R0836	lcm	960	540	30	2	2	2	2	0	0	0	opacity	0			1	S	1	00002427:11:7687	00002427
+R0838	lcm	960	540	240	5	2	2	2	0	0	0	gap,opacity,overlap	0			1	S	1	00002427:11:7690	00002427
+R0844	lcm	960	540	180	4	2	2	2	0	0	0	overlap,sameStart	0			2	S	2	00000366:11:2290,00002427:11:6139	00000366,00002427
+R0848	lcm	960	540	180	4	1	0	0	181	0	0	gap,overlap	4	U019,U021,U022	1/0/3,1/1/4,1/3/174,1/177/180	0	-	0		
+R0849	lcm	960	540	60	1	1	0	0	61	0	0	scale	1	U020	1/0/60	0	-	0		
+R0850	lcm	960	540	181	4	2	2	2	0	0	0	gap,overlap,sameStart	0			1	S	1	00000656:11:4540	00000656
+R0852	lcm	600	799	180	4	2	2	2	0	0	0	gap,overlap,sameStart	0			1	S	1	00000656:11:4647	00000656
+R0859	lcm	700	975	188	4	1	1	1	0	0	0	gap	0			0	-	0		
+R0881	lcm	400	520	1202	28	2	2	2	0	0	0	gap,opacity,overlap,sameStart	0			2	LX	4	0000001E:5403,0000001E:965	extra_0000001E,live_document_drag_in_viewport,live_pan_paper_and_dictionary,live_pan_reference_pages
+R0888	lcm	500	480	1200	28	2	2	2	0	0	0	gap,opacity,overlap,sameStart	0			2	LX	4	0000001E:5396,0000001E:964	extra_0000001E,live_document_drag_in_viewport,live_pan_paper_and_dictionary,live_pan_reference_pages
+R0902	lcm	960	540	480	7	4	4	4	0	0	0	move,opacity,text	0			1	-	0	000015E3:1866	
+R0925	lcm	960	540	621	21	3	3	3	0	0	0	gap,opacity,overlap	0			1	S	1	00000024:22:5	00000024
+R0931	lcm	960	540	1	2	2	2	2	0	0	0	move,rectangle	0			0	-	0		
+R0932	lcm	960	540	1	2	2	2	2	0	0	0	move,rectangle	0			0	-	0		
+R0933	lcm	960	540	1	2	2	2	2	0	0	0	move,rectangle	0			0	-	0		
+R0942	lcm	325	500	180	4	2	2	2	0	0	0	gap,overlap	0			2	-	0	000021E2:53:355,000021E2:574:202	
+R0944	lcm	325	500	180	4	2	2	2	0	0	0	gap,overlap	0			2	-	0	000021E2:53:161,000021E2:562:0	
+R0956	lcm	255	500	180	4	2	2	2	0	0	0		0			1	-	0	000021E2:211:232	
+R0957	lcm	255	500	180	4	2	2	2	0	0	0		0			5	-	0	000021E2:154:25,000021E2:211:0,000021E2:211:93,000021E2:429:0,000021E2:515:416	
+R0959	lcm	255	500	180	4	2	2	2	0	0	0		0			5	-	0	000021E2:141:1,000021E2:205:0,000021E2:211:180,000021E2:211:38,000021E2:435:0	
+R0969	lcm	960	540	210	9	1	1	1	0	0	0	gap	0			1	-	0	000000F2:910	
+R0976	lcm	960	540	225	6	2	2	2	0	0	0	opacity,overlap	0			1	S	1	00000BB7:11:1904	00000BB7
+R0981	lcm	960	540	240	3	2	2	2	0	0	0	opacity	0			2	S	1	00000BB7:11:1670,00000BB7:11:23	00000BB7
+R0994	lcm	620	540	189	4	1	1	1	0	0	0		0			3	S	1	00002464:11:248,00002464:11:675,00002464:11:770	00002464
+R0998	lcm	620	540	189	4	1	1	1	0	0	0		0			6	S	2	00002464:11:1216,0000246E:11:5749,0000246E:11:6021,0000246E:11:6211,0000246E:11:6383,0000246E:11:6599	00002464,0000246E
+R1012	lcm	960	540	440	16	6	6	6	0	0	0	gap,nonuniform,opacity,overlap,rectangle,scale,text	0			1	S	1	00002225:11:4087	00002225
+R1025	lcm	960	540	1000	2	2	2	2	0	0	0	move,opacity	0			1	S	1	00002225:11:895	00002225
+R1031	lcm	960	540	304	2	2	2	2	0	0	0	move	0			1	S	1	00002225:11:4063	00002225
+R1104	lcm	660	540	601	2	1	1	1	0	0	0	opacity,overlap,rotate,scale	0			1	S	1	000021FE:11:47	000021FE
+R1112	lcm	960	540	3607	1	1	1	1	0	0	0	rotate	0			3	S	1	00000E7B:82:1073,00000E7B:82:364,00000E7B:82:557	00000E7B
+R1114	lcm	960	540	180	4	2	2	2	0	0	0		0			2	S	1	00000E7B:82:1596,00000E7B:82:3166	00000E7B
+R1118	lcm	960	540	3607	1	1	1	1	0	0	0	rotate	0			1	S	1	00000E7B:82:232	00000E7B
+R1134	lcm	889	334	186	4	2	2	2	0	0	0	gap,overlap	0			2	S	1	00000E7B:82:460,00000E7B:82:762	00000E7B
+R1136	lcm	882	348	183	4	2	2	2	0	0	0	overlap,sameStart	0			2	S	1	00000E7B:82:457,00000E7B:82:660	00000E7B
+R1139	lcm	960	540	80	16	9	9	9	0	0	0	opacity	0			2	S	1	00000E7B:82:456,00000E7B:82:659	00000E7B
+R1140	lcm	960	540	120	8	5	5	5	0	0	0	opacity	0			2	S	1	00000E7B:82:459,00000E7B:82:761	00000E7B
+R1144	lcm	960	540	3501	1	1	1	1	0	0	0	rotate	0			0	-	0		
+R1151	lcm	511	514	8	3	2	2	2	0	0	0	move	0			6	S	1	00000EDF:89:5789,00000EDF:89:5858,00000EDF:89:5896,00000EDF:89:5932,00000EDF:89:5968,00000EDF:89:6033	00000EDF
+R1152	lcm	609	540	12	3	2	2	2	0	0	0	move,overlap,sameStart	0			7	S	1	00000EDF:89:5730,00000EDF:89:5811,00000EDF:89:5878,00000EDF:89:5914,00000EDF:89:5950,00000EDF:89:5983,00000EDF:89:6051	00000EDF
+R1161	lcm	399	540	180	8	4	4	4	0	0	0	gap,opacity,overlap,sameStart	0			1	S	1	0000156A:192:2992	0000156A
+R1168	lcm	399	540	180	11	4	4	4	0	0	0	gap,opacity,overlap,sameStart	0			2	S	1	0000156A:192:1246,0000156A:192:2370	0000156A
+R1170	lcm	399	540	180	11	4	4	4	0	0	0	gap,opacity,overlap,sameStart	0			1	S	1	0000156A:192:2861	0000156A
+R1197	lcm	960	540	240	249	6	6	6	0	0	0	move,opacity,overlap,sameStart	0			0	-	0		
+R1207	lcm	960	540	480	2	2	2	2	0	0	0	move	0			1	S	1	00002340:11:2091	00002340
+R1209	lcm	960	540	302	12	4	4	4	0	0	0	gap,opacity,overlap,sameStart	0			1	S	1	00002340:11:2094	00002340
+R1215	lcm	960	2241	240	86	4	4	4	0	0	0	move,opacity,overlap,sameStart	0			1	S	1	00002340:11:1859	00002340
+R1223	lcm	960	1262	20	6	2	2	2	0	0	0	move	0			1	S	1	00002340:11:2097	00002340
+R1224	lcm	960	540	20	6	2	2	2	0	0	0	move,overlap,sameStart	0			1	S	1	00002340:11:2223	00002340
+R1229	lcm	960	540	300	4	2	2	2	0	0	0	move	0			0	-	0		
+R1231	lcm	960	1000	240	3	2	2	2	0	0	0	opacity,overlap	0			2	S	1	00002340:11:1858,00002340:11:2096	00002340
+R1237	lcm	270	500	12	5	1	1	1	0	0	0		0			5	XM	4	0000001C:5622:2,00002317:61:85,00002317:71:58,00002325:37:66,00002325:47:0	choices_00002317,choices_00002317_0,choices_00002317_1,extra_00002317
+R1243	lcm	270	500	180	4	2	2	2	0	0	0		0			11	-	0	0000189A:1591:3,0000189A:855:1,0000189A:865:3,0000189A:871:17,000021E2:574:264,000021E2:614:0,000021E2:620:0,000021E2:626:0,000021E2:626:134,000021E2:626:253,000022CA:89:0	
+R1244	lcm	270	500	180	4	2	2	2	0	0	0		0			6	XM	63	00001CA0:378:0,00001CA0:62:245,00001E29:64:0,00001EB4:83:26,0000228D:8:11,000022CA:53:0	choices_00001CA0_0_0,choices_00001CA0_0_0_0,choices_00001CA0_0_0_0_0,choices_00001CA0_0_0_0_0_0,choices_00001CA0_0_0_0_0_1,choices_00001CA0_0_0_0_1,choices_00001CA0_0_0_0_1_0,choices_00001CA0_0_0_0_1_1,choices_00001CA0_0_0_1,choices_00001CA0_0_0_1_0,choices_00001CA0_0_0_1_0_0,choices_00001CA0_0_0_1_0_1,choices_00001CA0_0_0_1_1,choices_00001CA0_0_0_1_1_0,choices_00001CA0_0_0_1_1_1,choices_00001CA0_0_1,choices_00001CA0_0_1_0,choices_00001CA0_0_1_0_0,choices_00001CA0_0_1_0_0_0,choices_00001CA0_0_1_0_0_1,choices_00001CA0_0_1_0_1,choices_00001CA0_0_1_0_1_0,choices_00001CA0_0_1_0_1_1,choices_00001CA0_0_1_1,choices_00001CA0_0_1_1_0,choices_00001CA0_0_1_1_0_0,choices_00001CA0_0_1_1_0_1,choices_00001CA0_0_1_1_1,choices_00001CA0_0_1_1_1_0,choices_00001CA0_0_1_1_1_1,choices_00001CA0_1_0,choices_00001CA0_1_0_0,choices_00001CA0_1_0_0_0,choices_00001CA0_1_0_0_0_0,choices_00001CA0_1_0_0_0_1,choices_00001CA0_1_0_0_1,choices_00001CA0_1_0_0_1_0,choices_00001CA0_1_0_0_1_1,choices_00001CA0_1_0_1,choices_00001CA0_1_0_1_0,choices_00001CA0_1_0_1_0_0,choices_00001CA0_1_0_1_0_1,choices_00001CA0_1_0_1_1,choices_00001CA0_1_0_1_1_0,choices_00001CA0_1_0_1_1_1,choices_00001CA0_1_1,choices_00001CA0_1_1_0,choices_00001CA0_1_1_0_0,choices_00001CA0_1_1_0_0_0,choices_00001CA0_1_1_0_0_1,choices_00001CA0_1_1_0_1,choices_00001CA0_1_1_0_1_0,choices_00001CA0_1_1_0_1_1,choices_00001CA0_1_1_1,choices_00001CA0_1_1_1_0,choices_00001CA0_1_1_1_0_0,choices_00001CA0_1_1_1_0_1,choices_00001CA0_1_1_1_1,choices_00001CA0_1_1_1_1_0,choices_00001CA0_1_1_1_1_1,choices_00001E29,choices_00001EB4_1,extra_00001E29
+R1245	lcm	290	489	180	4	2	2	2	0	0	0	overlap,sameStart	0			1	-	0	000022CA:115:0	
+R1246	lcm	270	489	180	4	2	2	2	0	0	0	overlap,sameStart	0			9	XM	64	00001CA0:1041:12,00001CA0:256:304,00001CA0:62:0,00001CA0:62:238,00001E1B:42:101,000021E2:53:704,000021E2:64:222,0000228D:8:15,000022CA:65:0	choices_00001CA0_0_0,choices_00001CA0_0_0_0,choices_00001CA0_0_0_0_0,choices_00001CA0_0_0_0_0_0,choices_00001CA0_0_0_0_0_1,choices_00001CA0_0_0_0_1,choices_00001CA0_0_0_0_1_0,choices_00001CA0_0_0_0_1_1,choices_00001CA0_0_0_1,choices_00001CA0_0_0_1_0,choices_00001CA0_0_0_1_0_0,choices_00001CA0_0_0_1_0_1,choices_00001CA0_0_0_1_1,choices_00001CA0_0_0_1_1_0,choices_00001CA0_0_0_1_1_1,choices_00001CA0_0_1,choices_00001CA0_0_1_0,choices_00001CA0_0_1_0_0,choices_00001CA0_0_1_0_0_0,choices_00001CA0_0_1_0_0_1,choices_00001CA0_0_1_0_1,choices_00001CA0_0_1_0_1_0,choices_00001CA0_0_1_0_1_1,choices_00001CA0_0_1_1,choices_00001CA0_0_1_1_0,choices_00001CA0_0_1_1_0_0,choices_00001CA0_0_1_1_0_1,choices_00001CA0_0_1_1_1,choices_00001CA0_0_1_1_1_0,choices_00001CA0_0_1_1_1_1,choices_00001CA0_1_0,choices_00001CA0_1_0_0,choices_00001CA0_1_0_0_0,choices_00001CA0_1_0_0_0_0,choices_00001CA0_1_0_0_0_1,choices_00001CA0_1_0_0_1,choices_00001CA0_1_0_0_1_0,choices_00001CA0_1_0_0_1_1,choices_00001CA0_1_0_1,choices_00001CA0_1_0_1_0,choices_00001CA0_1_0_1_0_0,choices_00001CA0_1_0_1_0_1,choices_00001CA0_1_0_1_1,choices_00001CA0_1_0_1_1_0,choices_00001CA0_1_0_1_1_1,choices_00001CA0_1_1,choices_00001CA0_1_1_0,choices_00001CA0_1_1_0_0,choices_00001CA0_1_1_0_0_0,choices_00001CA0_1_1_0_0_1,choices_00001CA0_1_1_0_1,choices_00001CA0_1_1_0_1_0,choices_00001CA0_1_1_0_1_1,choices_00001CA0_1_1_1,choices_00001CA0_1_1_1_0,choices_00001CA0_1_1_1_0_0,choices_00001CA0_1_1_1_0_1,choices_00001CA0_1_1_1_1,choices_00001CA0_1_1_1_1_0,choices_00001CA0_1_1_1_1_1,choices_000021E2,choices_000021E2_0,choices_000021E2_1,extra_000021E2
+R1247	lcm	267	500	189	4	1	1	1	0	0	0		0			0	-	0		
+R1248	lcm	270	500	180	4	2	2	2	0	0	0		0			1	-	0	000022CA:103:0	
+R1249	lcm	270	500	180	4	2	2	2	0	0	0		0			1	-	0	000022CA:109:0	
+R1250	lcm	270	500	180	4	2	2	2	0	0	0	overlap,sameStart	0			4	XM	4	0000228D:8:7,000022CA:59:0,00002330:77:14,00002330:83:0	choices_00002330,choices_00002330_0,choices_00002330_1,extra_00002330
+R1251	lcm	290	489	180	4	2	2	2	0	0	0		0			3	XM	3	00001E29:54:0,000022CA:97:0,00002317:77:10	choices_00001E29,choices_00002317_0,extra_00001E29
+R1252	lcm	270	500	180	4	2	2	2	0	0	0		0			61	XM	88	0000001C:3913:4,0000001C:5690:12,0000001C:5696:12,0000001E:4810:3,00001878:1109,0000189A:898:0,00001CA0:1037:1,00001CA0:1041:45,00001CA0:142:0,00001CA0:142:127,00001CA0:200:390,00001CA0:204:455,00001CA0:256:392,00001CA0:262:0,00001CA0:268:39,00001CA0:274:0,00001CA0:356:32,00001CA0:402:1,00001CA0:454:27,00001CA0:62:189,00001CA0:62:46,00001D5F:14:2,00001E03:16:2,00001E0F:38:2,00001E1B:38:2,00001E1B:42:140,00001E29:40:1,00001E29:44:194,00001E29:50:0,00001E29:54:82,00001E29:64:36,00001E47:29:2,00001E47:33:250,00001EA4:68:2,00001EB4:67:2,00001EB4:83:47,000021D5:25:2,000021E2:329:1,000021E2:53:221,000021E2:53:39,000021E2:562:2,000021E2:574:237,000021E2:574:301,000021E2:574:429,000021E2:574:484,000021E2:60:0,000021E2:674:40,000021E2:733:121,000021E2:772:0,0000228D:8:3,000022CA:47:0,00002317:61:94,00002317:67:2,00002317:71:92,00002317:77:42,00002325:33:2,00002325:37:110,00002330:73:2,00002330:77:379,00002330:77:66,00002330:83:41	choices_00001CA0_0,choices_00001CA0_0_0,choices_00001CA0_0_0_0,choices_00001CA0_0_0_0_0,choices_00001CA0_0_0_0_0_0,choices_00001CA0_0_0_0_0_1,choices_00001CA0_0_0_0_1,choices_00001CA0_0_0_0_1_0,choices_00001CA0_0_0_0_1_1,choices_00001CA0_0_0_1,choices_00001CA0_0_0_1_0,choices_00001CA0_0_0_1_0_0,choices_00001CA0_0_0_1_0_1,choices_00001CA0_0_0_1_1,choices_00001CA0_0_0_1_1_0,choices_00001CA0_0_0_1_1_1,choices_00001CA0_0_1,choices_00001CA0_0_1_0,choices_00001CA0_0_1_0_0,choices_00001CA0_0_1_0_0_0,choices_00001CA0_0_1_0_0_1,choices_00001CA0_0_1_0_1,choices_00001CA0_0_1_0_1_0,choices_00001CA0_0_1_0_1_1,choices_00001CA0_0_1_1,choices_00001CA0_0_1_1_0,choices_00001CA0_0_1_1_0_0,choices_00001CA0_0_1_1_0_1,choices_00001CA0_0_1_1_1,choices_00001CA0_0_1_1_1_0,choices_00001CA0_0_1_1_1_1,choices_00001CA0_1,choices_00001CA0_1_0,choices_00001CA0_1_0_0,choices_00001CA0_1_0_0_0,choices_00001CA0_1_0_0_0_0,choices_00001CA0_1_0_0_0_1,choices_00001CA0_1_0_0_1,choices_00001CA0_1_0_0_1_0,choices_00001CA0_1_0_0_1_1,choices_00001CA0_1_0_1,choices_00001CA0_1_0_1_0,choices_00001CA0_1_0_1_0_0,choices_00001CA0_1_0_1_0_1,choices_00001CA0_1_0_1_1,choices_00001CA0_1_0_1_1_0,choices_00001CA0_1_0_1_1_1,choices_00001CA0_1_1,choices_00001CA0_1_1_0,choices_00001CA0_1_1_0_0,choices_00001CA0_1_1_0_0_0,choices_00001CA0_1_1_0_0_1,choices_00001CA0_1_1_0_1,choices_00001CA0_1_1_0_1_0,choices_00001CA0_1_1_0_1_1,choices_00001CA0_1_1_1,choices_00001CA0_1_1_1_0,choices_00001CA0_1_1_1_0_0,choices_00001CA0_1_1_1_0_1,choices_00001CA0_1_1_1_1,choices_00001CA0_1_1_1_1_0,choices_00001CA0_1_1_1_1_1,choices_00001D5F,choices_00001D5F_0,choices_00001D5F_1,choices_00001E29,choices_00001EA4,choices_00001EA4_0,choices_00001EA4_1,choices_00001EB4,choices_00001EB4_0,choices_00001EB4_1,choices_000021E2,choices_000021E2_0,choices_000021E2_1,choices_00002317,choices_00002317_0,choices_00002317_1,choices_00002330,choices_00002330_0,choices_00002330_1,extra_00001D5F,extra_00001E29,extra_00001EA4,extra_00001EB4,extra_000021E2,extra_00002317,extra_00002330
+R1253	lcm	270	500	180	4	2	2	2	0	0	0		0			14	XM	51	0000001C:5690:0,0000001C:5696:0,00001CA0:268:5,00001CA0:352:1,00001CA0:365:51,00001CA0:450:0,00001E29:54:122,000021E2:53:177,000021E2:715:2,000021E2:788:4,000021E2:798:2,0000228D:8:5,000022CA:41:0,00002317:77:0	choices_00001CA0_0_0_0_0,choices_00001CA0_0_0_0_0_0,choices_00001CA0_0_0_0_0_1,choices_00001CA0_0_0_0_1,choices_00001CA0_0_0_0_1_0,choices_00001CA0_0_0_0_1_1,choices_00001CA0_0_0_1_0,choices_00001CA0_0_0_1_0_0,choices_00001CA0_0_0_1_0_1,choices_00001CA0_0_0_1_1,choices_00001CA0_0_0_1_1_0,choices_00001CA0_0_0_1_1_1,choices_00001CA0_0_1_0_0,choices_00001CA0_0_1_0_0_0,choices_00001CA0_0_1_0_0_1,choices_00001CA0_0_1_0_1,choices_00001CA0_0_1_0_1_0,choices_00001CA0_0_1_0_1_1,choices_00001CA0_0_1_1_0,choices_00001CA0_0_1_1_0_0,choices_00001CA0_0_1_1_0_1,choices_00001CA0_0_1_1_1,choices_00001CA0_0_1_1_1_0,choices_00001CA0_0_1_1_1_1,choices_00001CA0_1_0_0_0,choices_00001CA0_1_0_0_0_0,choices_00001CA0_1_0_0_0_1,choices_00001CA0_1_0_0_1,choices_00001CA0_1_0_0_1_0,choices_00001CA0_1_0_0_1_1,choices_00001CA0_1_0_1_0,choices_00001CA0_1_0_1_0_0,choices_00001CA0_1_0_1_0_1,choices_00001CA0_1_0_1_1,choices_00001CA0_1_0_1_1_0,choices_00001CA0_1_0_1_1_1,choices_00001CA0_1_1_0_0,choices_00001CA0_1_1_0_0_0,choices_00001CA0_1_1_0_0_1,choices_00001CA0_1_1_0_1,choices_00001CA0_1_1_0_1_0,choices_00001CA0_1_1_0_1_1,choices_00001CA0_1_1_1_0,choices_00001CA0_1_1_1_0_0,choices_00001CA0_1_1_1_0_1,choices_00001CA0_1_1_1_1,choices_00001CA0_1_1_1_1_0,choices_00001CA0_1_1_1_1_1,choices_00001E29,choices_00002317_0,extra_00001E29
+R1254	lcm	155	185	30	5	1	1	1	0	0	0	gap	0			1	-	0	0000189A:877	
+R1307	lcm	960	657	14	3	2	2	2	0	0	0	move	0			1	S	1	000008E8:8:3550	000008E8
+R1308	lcm	960	657	14	3	2	2	2	0	0	0	move	0			1	S	1	000008E8:8:3643	000008E8
+R1309	lcm	960	657	14	4	3	3	3	0	0	0	move	0			1	S	1	000008E8:8:3726	000008E8
+R1310	lcm	960	657	14	4	3	3	3	0	0	0	move	0			1	S	1	000008E8:8:3744	000008E8
+R1321	lcm	409	520	250	4	1	1	1	0	0	0		0			2	S	1	000008D0:33:1461,000008D0:33:1541	000008D0
+R1322	lcm	960	540	90	5	3	3	3	0	1	1	opacity,rectangle	0			1	S	1	000008D0:33:1657	000008D0
+R1326	lcm	20	20	30	2	1	1	1	0	0	0	opacity,overlap,sameStart	0			0	-	0		
+R1327	lcm	20	20	30	4	2	2	2	0	0	0	opacity,overlap,sameStart	0			0	-	0		
+R1333	lcm	384	216	360	6	4	4	4	0	0	0	opacity	0			1	-	0	00001923:270	
+R1392	lcm	20	20	30	2	1	1	1	0	0	0	opacity,overlap,sameStart	0			0	-	0		
+R1394	lcm	20	20	30	4	2	2	2	0	0	0	opacity,overlap,sameStart,text	0			0	-	0		
+R1395	lcm	20	20	30	2	1	1	1	0	0	0	opacity,overlap,sameStart	0			0	LC	6		live_chapter_manual,live_chapter_read_only,live_chapter_skip,live_pan_history,slots_chapter_manual,slots_saved_slots
+R1396	lcm	21	21	30	4	2	2	2	0	0	0	opacity,overlap,sameStart	0			0	LC	5		live_chapter_manual,live_chapter_read_only,live_chapter_skip,live_pan_history,slots_chapter_manual
+R1398	lcm	20	20	30	2	1	1	1	0	0	0	opacity,overlap,sameStart	0			0	-	0		
+R1399	lcm	20	20	30	4	2	2	2	0	0	0	opacity,overlap,sameStart	0			0	-	0		
+R1401	lcm	20	20	30	2	1	1	1	0	0	0	opacity,overlap,sameStart	0			0	-	0		
+R1402	lcm	20	20	30	4	2	2	2	0	0	0	opacity,overlap,sameStart	0			0	-	0		
+R1405	lcm	20	20	30	2	1	1	1	0	0	0	opacity,overlap,sameStart	0			0	-	0		
+R1406	lcm	20	20	30	4	2	2	2	0	0	0	opacity,overlap,sameStart	0			0	-	0		
+R1408	lcm	20	20	30	2	1	1	1	0	0	0	opacity,overlap,sameStart	0			1	-	0	000022FF:56	
+R1409	lcm	20	20	30	4	2	2	2	0	0	0	opacity,overlap,sameStart	0			2	-	0	000022FF:36,000022FF:47	
+R1411	lcm	20	20	30	2	1	1	1	0	0	0	opacity,overlap,sameStart	0			0	-	0		
+R1412	lcm	20	20	30	4	2	2	2	0	0	0	opacity,overlap,sameStart	0			0	-	0		
+R1413	lcm	20	20	30	2	1	1	1	0	0	0	opacity,overlap,sameStart	0			0	-	0		
+R1414	lcm	20	20	30	4	2	2	2	0	0	0	opacity,overlap,sameStart	0			0	-	0		
+R1417	lcm	960	540	300	4	3	3	3	0	0	0	opacity,overlap,rectangle,sameStart	0			1	-	0	00001923:109	
+R1419	lcm	20	20	30	2	1	1	1	0	0	0	opacity,overlap,sameStart	0			0	-	0		
+R1420	lcm	20	20	30	4	2	2	2	0	0	0	opacity,overlap,sameStart	0			0	-	0		
+R1425	lcm	20	20	24	24	2	2	2	0	0	0	gap	0			0	-	0		
+R1439	lcm	960	540	60	1	1	1	1	0	0	0	move	0			22	LC	2	0000001C:3230,0000001E:1769,0000001E:701,000000F2:481,000016C3:179,000016C3:197,000016C3:215,000016C3:31,000016C3:50,000016C3:69,00001878:126,00001878:1522,00001878:1626,00001878:2012,0000189A:371,00001923:532,000019DD:305,000019DD:408,00001F98:48,00001FBE:303,0000227A:144,000022FF:139	live_pan_paper_and_dictionary,slots_saved_slots
+R1440	lcm	960	540	60	1	1	1	1	0	0	0	move	0			6	LCX	8	0000001C:1127,0000189A:1564,000019E9:21,00001F8A:65,000022FF:43,000022FF:52	extra_000019E9,live_chapter_manual,live_chapter_read_only,live_chapter_skip,live_pan_history,live_pan_navigator,live_pan_windows_messages,slots_chapter_manual
+R1441	lcm	960	100	60	1	1	1	1	0	0	0	move	0			1	-	0	0000189A:1258	
+R1456	lcm	640	480	60	3	3	3	3	0	1	1		0			1	-	0	0000001C:1183	
+R1508	lcm	960	540	360	4	2	2	2	0	0	0	gap,move,nonuniform,opacity,overlap,rectangle,sameStart,scale	0			1	C	1	0000227A:29	slots_saved_slots
+R1514	lcm	960	540	181	2	1	1	1	0	0	0	move,nonuniform,overlap,sameStart,scale	0			1	-	0	0000227A:301	
+R1591	lcm	800	430	20	1	1	1	1	0	0	0	move,opacity,text	0			0	-	0		
+R1600	lcm	640	480	40	1	1	1	1	0	0	0	opacity	0			0	-	0		
+R1601	lcm	640	480	40	1	1	1	1	0	0	0	opacity	0			0	-	0		
+R1602	lcm	960	20	1249	1	1	0	0	1250	0	0	move	1	U025	1/0/1249	0	-	0		
+R1621	lcm	300	120	120	3	2	2	2	0	0	0	opacity,overlap,rectangle,sameStart	0			1	L	1	00001F8A:80	live_pan_history
+R1624	lcm	400	80	40	2	2	2	2	0	0	0	rectangle	0			0	-	0		
+R1626	lcm	20	20	197	1	1	1	1	0	0	0	rotate	0			0	-	0		
+R1634	lcm	50	18	120	4	2	2	2	0	0	0	opacity,overlap,sameStart,text	0			3	-	0	0000001C:2994,0000001C:4497,00001F8A:386	
+R1636	lcm	200	28	40	4	2	2	2	0	0	0	move,opacity,text	0			5	-	0	0000001C:338,0000001C:339,0000001C:346,0000001C:348,0000001C:370	
+R1645	lcm	300	20	40	5	4	4	4	0	0	0	move,opacity,text	0			1	L	1	00001F8A:31	live_chapter_read_only
+R1647	lcm	960	300	120	4	4	4	4	0	3	3	opacity	0			3	-	0	0000001C:1445,0000001C:277,0000001C:6010	
+R1658	lcm	300	20	350	5	4	4	4	0	0	0	move,opacity,overlap,text	0			1	-	0	0000001C:3120	
+R1664	lcm	960	540	268	10	2	2	2	0	1	1	move,opacity,rectangle,text	0			1	-	0	000015E3:1685	
+R1666	lcm	960	540	440	5	3	3	3	0	1	1	opacity,rectangle,text	0			0	-	0		
+R1673	lcm	960	540	1260	43	7	7	7	0	22	22	move,opacity,rotate	0			3	S	1	00000024:22:0,00000024:45:0,00000024:55:0	00000024
+R1683	lcm	40	30	180	1	1	1	1	0	0	0	opacity,text	0			0	-	0		
+R1687	lcm	40	25	40	6	3	3	3	0	0	0	move,opacity,overlap,sameStart,text	0			8	LC	7	0000001C:5005,0000001C:5019,0000001C:5029,0000001C:5050,0000001C:6329,0000001C:6343,0000001C:6353,0000001C:6374	live_chapter_manual,live_chapter_read_only,live_chapter_skip,live_pan_history,live_pan_navigator,live_pan_windows_messages,slots_chapter_manual
+R1689	lcm	855	480	20	1	1	1	1	0	0	0	rectangle	0			0	-	0		
+R2278	lcm	960	540	20	10	1	1	1	0	0	0		0			2	M	40	000015E3:1115,00001C8C:220	choices_00001C8C_0_0_0,choices_00001C8C_0_10_0,choices_00001C8C_0_11_0,choices_00001C8C_0_12_0,choices_00001C8C_0_13_0,choices_00001C8C_0_14_0,choices_00001C8C_0_15_0,choices_00001C8C_0_16_0,choices_00001C8C_0_17_0,choices_00001C8C_0_18_0,choices_00001C8C_0_19_0,choices_00001C8C_0_1_0,choices_00001C8C_0_2_0,choices_00001C8C_0_3_0,choices_00001C8C_0_4_0,choices_00001C8C_0_5_0,choices_00001C8C_0_6_0,choices_00001C8C_0_7_0,choices_00001C8C_0_8_0,choices_00001C8C_0_9_0,choices_00001C8C_1_0_0,choices_00001C8C_1_10_0,choices_00001C8C_1_11_0,choices_00001C8C_1_12_0,choices_00001C8C_1_13_0,choices_00001C8C_1_14_0,choices_00001C8C_1_15_0,choices_00001C8C_1_16_0,choices_00001C8C_1_17_0,choices_00001C8C_1_18_0,choices_00001C8C_1_19_0,choices_00001C8C_1_1_0,choices_00001C8C_1_2_0,choices_00001C8C_1_3_0,choices_00001C8C_1_4_0,choices_00001C8C_1_5_0,choices_00001C8C_1_6_0,choices_00001C8C_1_7_0,choices_00001C8C_1_8_0,choices_00001C8C_1_9_0
+R2279	lcm	180	101	20	10	1	1	1	0	0	0	opacity	0			2	-	0	0000001C:2704,0000001C:2725	
+R2280	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2281	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2282	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2283	lcm	240	141	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2284	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2285	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2286	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2287	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2288	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2289	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2290	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2291	lcm	240	141	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2292	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	C	1		slots_saved_slots
+R2293	lcm	240	141	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2294	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2295	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2296	lcm	240	141	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2297	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2298	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2299	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2300	lcm	240	141	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2301	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2302	lcm	240	141	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2303	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2304	lcm	240	141	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2305	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2306	lcm	240	141	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2307	lcm	240	141	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2308	lcm	240	141	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2309	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	C	1		slots_saved_slots
+R2310	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2311	lcm	240	141	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2312	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2313	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2314	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2315	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2316	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2317	lcm	240	141	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2318	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2319	lcm	240	141	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2320	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2321	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2322	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	C	1		slots_saved_slots
+R2323	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2324	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2325	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2326	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2327	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2328	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2329	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2330	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2331	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	LC	5		live_chapter_manual,live_chapter_read_only,live_chapter_skip,live_pan_history,slots_chapter_manual
+R2332	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2333	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2334	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2335	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2336	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2337	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2338	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2339	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2340	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2341	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2342	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2343	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2344	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2345	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2346	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	C	1		slots_saved_slots
+R2347	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2348	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2349	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2350	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2351	lcm	240	141	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2352	lcm	240	141	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2353	lcm	240	141	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2354	lcm	240	141	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2355	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2356	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2357	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2358	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2359	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2360	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2361	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2362	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2363	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2364	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2365	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2366	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2367	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2368	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2369	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2370	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2371	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2372	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2373	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2374	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2375	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2376	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2377	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2378	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2379	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2380	lcm	240	141	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2381	lcm	240	141	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2382	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2383	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2384	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2385	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2386	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2387	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2388	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2389	lcm	240	134	10	10	1	1	1	0	0	0		0			1	M	16	00001CA0:490	choices_00001CA0_0_0_0_0_0,choices_00001CA0_0_0_0_1_0,choices_00001CA0_0_0_1_0_0,choices_00001CA0_0_0_1_1_0,choices_00001CA0_0_1_0_0_0,choices_00001CA0_0_1_0_1_0,choices_00001CA0_0_1_1_0_0,choices_00001CA0_0_1_1_1_0,choices_00001CA0_1_0_0_0_0,choices_00001CA0_1_0_0_1_0,choices_00001CA0_1_0_1_0_0,choices_00001CA0_1_0_1_1_0,choices_00001CA0_1_1_0_0_0,choices_00001CA0_1_1_0_1_0,choices_00001CA0_1_1_1_0_0,choices_00001CA0_1_1_1_1_0
+R2390	lcm	240	134	10	10	1	1	1	0	0	0		0			1	-	0	00001CA0:699	
+R2391	lcm	240	134	10	10	1	1	1	0	0	0		0			1	-	0	00001CA0:781	
+R2392	lcm	240	134	10	10	1	1	1	0	0	0		0			1	-	0	00001CA0:820	
+R2393	lcm	240	134	10	10	1	1	1	0	0	0		0			0	-	0		
+R2394	lcm	240	141	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2395	lcm	240	134	10	10	1	1	1	0	0	0		0			1	-	0	00001CA0:978	
+R2396	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2397	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2398	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2399	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2400	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2401	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2402	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2403	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2404	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2405	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2406	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2407	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2408	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2409	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2410	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2411	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2412	lcm	240	141	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2413	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2414	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2415	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2416	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2417	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2418	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2419	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2420	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2421	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2422	lcm	240	141	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2423	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2424	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2425	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2426	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2427	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2428	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2429	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2430	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2431	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2432	lcm	240	141	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2433	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2434	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2435	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2436	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2437	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2438	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2439	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2440	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2441	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2442	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2443	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2444	lcm	240	141	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2445	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2446	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2447	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2448	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2449	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2450	lcm	240	134	10	10	1	1	1	0	0	0		0			1	-	0	00001CA0:902	
+R2451	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2452	lcm	240	141	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2453	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2454	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2455	lcm	240	141	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2456	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2457	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2458	lcm	240	141	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2459	lcm	240	141	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2460	lcm	240	141	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2461	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2462	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2463	lcm	240	141	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2464	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2465	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2466	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2467	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2468	lcm	300	168	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2469	lcm	240	141	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2470	lcm	240	141	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2471	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2472	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2473	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2474	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2475	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2476	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2477	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2478	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2479	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2480	lcm	240	134	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2481	lcm	72	40	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2482	lcm	80	45	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2483	lcm	80	45	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2484	lcm	80	45	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2485	lcm	80	45	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2486	lcm	80	45	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2487	lcm	80	45	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2488	lcm	80	45	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2489	lcm	80	45	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2490	lcm	80	45	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2491	lcm	80	45	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2492	lcm	80	45	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2493	lcm	80	45	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2494	lcm	80	45	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2495	lcm	80	45	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2496	lcm	80	45	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2497	lcm	80	45	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2498	lcm	80	45	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2499	lcm	80	45	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2500	lcm	80	45	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2501	lcm	80	45	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2502	lcm	80	45	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2503	lcm	80	45	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2504	lcm	75	43	10	10	1	1	1	0	0	0		0			0	-	0		
+R2505	lcm	75	43	10	10	1	1	1	0	0	0		0			0	-	0		
+R2506	lcm	75	43	10	10	1	1	1	0	0	0		0			0	-	0		
+R2507	lcm	75	43	10	10	1	1	1	0	0	0		0			0	-	0		
+R2508	lcm	75	43	10	10	1	1	1	0	0	0		0			0	-	0		
+R2509	lcm	75	43	10	10	1	1	1	0	0	0		0			0	-	0		
+R2510	lcm	72	40	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2511	lcm	75	43	10	10	1	1	1	0	0	0		0			0	-	0		
+R2512	lcm	140	80	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2513	lcm	80	45	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2514	lcm	72	40	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2515	lcm	72	40	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2516	lcm	72	40	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2517	lcm	72	40	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2518	lcm	72	40	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2519	lcm	72	40	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2520	lcm	72	40	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2521	lcm	80	45	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2522	lcm	80	45	300	4	2	2	2	0	0	0	opacity	0			0	-	0		
+R2527	lcm	210	30	30	2	1	1	1	0	0	0	opacity,overlap,rectangle,sameStart	0			0	-	0		
+R2540	lcm	40	25	20	2	1	1	1	0	0	0	move,overlap,sameStart	0			6	-	0	0000001C:5010,0000001C:5041,0000001C:5046,0000001C:6334,0000001C:6365,0000001C:6370	
+R2542	lcm	25	30	40	2	1	1	1	0	0	0	move	0			6	-	0	0000001C:5018,0000001C:5030,0000001C:5049,0000001C:6342,0000001C:6354,0000001C:6373	
+R2544	lcm	40	30	180	1	1	1	1	0	0	0	opacity	0			0	-	0		
+R2550	lcm	40	25	20	2	1	1	1	0	0	0	move,overlap,sameStart	0			1	-	0	0000001C:5070	
+R2760	lcm	80	40	31	2	2	2	2	0	0	0	move	0			0	-	0		
+R2775	lcm	960	540	941	14	5	5	5	0	0	0	gap,move,opacity,overlap,sameStart,text	0			1	-	0	00001CA0:742	
+R2776	lcm	960	540	941	14	5	5	5	0	0	0	gap,move,opacity,overlap,sameStart,text	0			1	-	0	00001CA0:654	
+R2777	lcm	960	540	1056	17	5	5	5	0	0	0	gap,move,opacity,overlap,sameStart,text	0			1	-	0	00001CA0:1021	
+R2779	lcm	960	540	941	15	5	5	5	0	0	0	gap,move,opacity,overlap,sameStart,text	0			1	M	16	00001CA0:433	choices_00001CA0_0_0_0_0_0,choices_00001CA0_0_0_0_1_0,choices_00001CA0_0_0_1_0_0,choices_00001CA0_0_0_1_1_0,choices_00001CA0_0_1_0_0_0,choices_00001CA0_0_1_0_1_0,choices_00001CA0_0_1_1_0_0,choices_00001CA0_0_1_1_1_0,choices_00001CA0_1_0_0_0_0,choices_00001CA0_1_0_0_1_0,choices_00001CA0_1_0_1_0_0,choices_00001CA0_1_0_1_1_0,choices_00001CA0_1_1_0_0_0,choices_00001CA0_1_1_0_1_0,choices_00001CA0_1_1_1_0_0,choices_00001CA0_1_1_1_1_0
+R2782	lcm	960	540	1056	15	5	5	5	0	0	0	gap,move,opacity,overlap,text	0			1	-	0	00001CA0:857	
+R2783	lcm	960	540	941	12	4	4	4	0	0	0	gap,move,opacity,overlap,text	0			1	-	0	00001CA0:939	
+R2790	lcm	25	30	40	2	1	1	1	0	0	0	move	0			2	LC	7	0000001C:5068,0000001C:6384	live_chapter_manual,live_chapter_read_only,live_chapter_skip,live_pan_history,live_pan_navigator,live_pan_windows_messages,slots_chapter_manual
+R2793	lcm	40	30	40	2	1	1	1	0	0	0	move	0			1	-	0	0000001C:5062	
+R2796	lcm	2000	2000	180	1	1	1	1	0	0	0	opacity,scale	0			0	-	0		
+R2798	lcm	60	60	10	2	2	2	2	0	0	0	move,opacity,rotate	0			1	LC	5	0000001C:58	live_chapter_manual,live_chapter_read_only,live_chapter_skip,live_pan_history,slots_chapter_manual
+R2804	lcm	250	39	300	5	2	2	2	0	0	0	gap,move,overlap,sameStart	0			0	-	0		
+R2806	lcm	250	39	300	5	2	2	2	0	0	0	gap,move,overlap,sameStart	0			0	-	0		
+R2808	lcm	960	540	59	28	1	1	1	0	1	1	overlap,sameStart	0			1	-	0	000015E3:1269	
+R2838	lcm	960	540	320	10	4	4	4	0	0	0	move,opacity	0			1	-	0	000015E3:776	
+R2842	lcm	960	540	120	19	10	10	10	0	0	0	move,rectangle	0			1	-	0	000015E3:687	
+R2845	lcm	960	540	359	16	4	4	4	0	0	0	gap,move,opacity,overlap,rectangle,scale	0			1	-	0	000015E3:1620	
+R2850	lcm	960	540	170	3	1	1	1	0	0	0	move,opacity,scale	0			1	-	0	000015E3:1121	
+R2858	lcm	960	540	3541	9	2	2	2	0	0	0	gap,opacity	0			1	-	0	00000656:38	
+R2870	lcm	350	120	60	3	1	1	1	0	0	0	gap,opacity,overlap,sameStart	0			0	-	0		
+R2874	lcm	635	81	40	3	2	2	2	0	0	0	opacity	0			1	L	4	000000F2:163	live_document_drag_in_viewport,live_pan_paper_and_dictionary,live_pan_reference_pages,live_title_hover_geometry
+R2883	lcm	800	176	10	5	1	1	1	0	0	0		0			0	-	0		
+R2896	lcm	380	60	15	5	1	1	1	0	0	0		0			8	LC	14	000000F2:115,000000F2:130,000000F2:133,000000F2:134,000000F2:135,000000F2:136,000000F2:137,000000F2:138	live_chapter_manual,live_chapter_read_only,live_chapter_skip,live_document_drag_in_viewport,live_pan_history,live_pan_navigator,live_pan_paper_and_dictionary,live_pan_reference_pages,live_pan_windows_messages,live_preview_once,live_title_hover_geometry,slots_chapter_manual,slots_preview_once,slots_saved_slots
+R2909	lcm	350	120	60	3	1	1	1	0	0	0	gap,opacity,overlap,sameStart	0			0	-	0		
+R2914	lcm	350	120	60	3	1	1	1	0	0	0	gap,opacity,overlap,sameStart	0			0	-	0		
+R2930	lcm	960	540	203	18	3	3	3	0	18	18	opacity,scale	0			1	-	0	000000F2:513	
+R2950	lcm	640	480	300	1	1	1	1	0	0	0	opacity,text	0			0	-	0		
+R2959	lcm	209	40	40	2	1	1	1	0	0	0	opacity	0			0	-	0		
+R2967	lcm	960	540	25	1	1	1	1	0	1	1	opacity,rectangle	0			1	-	0	000023C1:167	
+R2973	lcm	209	40	40	2	1	1	1	0	0	0	opacity	0			0	-	0		
+R2974	lcm	960	540	120	2	2	2	2	0	2	2	opacity,rectangle,text	0			1	-	0	000023C1:170	
+R3002	lcm	960	540	900	20	5	5	5	0	0	0	gap,opacity	0			1	-	0	00000024:55:5	
+R3020	lcm	713	373	1200	7	3	3	3	0	0	0	gap,move,overlap,rectangle,sameStart	0			1	-	0	0000001C:2296	
+R3180	lcm	108	20	40	2	1	1	1	0	0	0	nonuniform,opacity	0			0	-	0		
+R3181	lcm	108	19	40	2	1	1	1	0	0	0	nonuniform,opacity	0			0	-	0		
+R3253	lcm	960	70	20	1	1	1	1	0	0	0	nonuniform,scale	0			5	-	0	0000001E:2450,0000001E:2540,000000F2:1037,000019DD:114,00001FBE:104	
+R3255	lcm	918	540	30	2	1	1	1	0	0	0	overlap,sameStart	0			0	-	0		
+R3257	lcm	444	540	30	2	1	1	1	0	0	0	overlap,sameStart	0			0	-	0		
+R3259	lcm	355	360	30	2	1	1	1	0	0	0	overlap,sameStart	0			0	-	0		
+R3265	lcm	122	410	30	2	1	1	1	0	0	0	overlap,sameStart	0			0	-	0		
+R3267	lcm	103	368	60	2	1	1	1	0	0	0		0			0	-	0		
+R3271	lcm	142	500	30	2	1	1	1	0	0	0	overlap,sameStart	0			0	-	0		
+R3273	lcm	160	372	30	2	1	1	1	0	0	0	overlap,sameStart	0			0	-	0		
+R3275	lcm	107	425	60	2	1	1	1	0	0	0		0			0	-	0		
+R3278	lcm	145	470	30	2	1	1	1	0	0	0	overlap,sameStart	0			0	-	0		
+R3280	lcm	112	420	30	2	1	1	1	0	0	0	overlap,sameStart	0			0	-	0		
+R3283	lcm	177	497	60	2	1	1	1	0	0	0		0			0	-	0		
+R3285	lcm	127	383	30	2	1	1	1	0	0	0	overlap,sameStart	0			0	-	0		
+R3287	lcm	146	434	60	2	1	1	1	0	0	0		0			0	-	0		
+R3289	lcm	204	444	60	2	1	1	1	0	0	0		0			0	-	0		
+R3291	lcm	125	373	60	2	1	1	1	0	0	0		0			0	-	0		
+R3293	lcm	176	414	60	2	1	1	1	0	0	0		0			0	-	0		
+R3295	lcm	113	435	60	2	1	1	1	0	0	0		0			0	-	0		
+R3298	lcm	176	414	60	2	1	1	1	0	0	0		0			0	-	0		
+R3300	lcm	135	430	30	2	1	1	1	0	0	0	overlap,sameStart	0			0	-	0		
+R3303	lcm	153	475	60	2	1	1	1	0	0	0		0			0	-	0		
+R3305	lcm	229	339	60	2	1	1	1	0	0	0		0			0	-	0		
+R3308	lcm	276	315	60	2	1	1	1	0	0	0		0			0	-	0		
+R3310	lcm	192	277	60	2	1	1	1	0	0	0		0			0	-	0		
+R3313	lcm	127	391	30	2	1	1	1	0	0	0	overlap,sameStart	0			0	-	0		
+R3315	lcm	402	394	30	2	1	1	1	0	0	0	overlap,sameStart	0			0	-	0		
+R3317	lcm	116	350	30	2	1	1	1	0	0	0	overlap,sameStart	0			0	-	0		
+R3319	lcm	289	316	30	2	1	1	1	0	0	0	overlap,sameStart	0			0	-	0		
+R3322	lcm	108	20	30	2	1	1	1	0	0	0	nonuniform,opacity,overlap,sameStart	0			0	-	0		
+R3323	lcm	108	20	30	2	1	1	1	0	0	0	nonuniform,opacity,overlap,sameStart	0			0	-	0		
+R3327	lcm	816	459	30	1	1	1	1	0	0	0	opacity	0			1	-	0	00001878:704	
+R3345	lcm	264	128	30	3	2	2	2	0	0	0	opacity	0			0	-	0		
+R3348	lcm	595	274	30	3	2	2	2	0	0	0	opacity	0			0	-	0		
+R3351	lcm	433	448	30	3	2	2	2	0	0	0	opacity	0			0	-	0		
+R3354	lcm	489	272	30	3	2	2	2	0	0	0	opacity	0			0	-	0		
+R3357	lcm	816	117	30	3	2	2	2	0	0	0	opacity	0			0	-	0		
+R3360	lcm	487	166	30	3	2	2	2	0	0	0	opacity	0			0	-	0		
+R3363	lcm	754	374	30	3	2	2	2	0	0	0	opacity	0			0	-	0		
+R3366	lcm	202	131	30	3	2	2	2	0	0	0	opacity	0			0	-	0		
+R3373	lcm	148	195	30	3	2	2	2	0	0	0	opacity	0			0	-	0		
+R3374	lcm	133	179	30	3	2	2	2	0	0	0	opacity	0			0	-	0		
+R3375	lcm	619	104	30	3	2	2	2	0	0	0	opacity	0			0	-	0		
+R3378	lcm	474	238	30	3	2	2	2	0	0	0	opacity	0			0	-	0		
+R3380	lcm	565	301	30	3	2	2	2	0	0	0	opacity	0			0	-	0		
+R3384	lcm	366	131	30	3	2	2	2	0	0	0	opacity	0			0	-	0		
+R3387	lcm	215	177	30	3	2	2	2	0	0	0	opacity	0			0	-	0		
+R3390	lcm	19	19	20	3	2	2	2	0	0	0	opacity	0			2	-	0	00001878:1008,00001878:749	
+R3394	lcm	82	83	40	2	1	1	1	0	0	0	opacity	0			1	-	0	00001878:996	
+R3398	lcm	960	540	30	1	1	1	1	0	0	0	opacity,scale	0			1	-	0	00001878:988	
+R3401	lcm	264	145	40	3	2	2	2	0	0	0	opacity	0			1	-	0	00001878:1002	
+R3406	lcm	25	19	40	3	2	2	2	0	0	0	opacity	0			1	-	0	00001878:1004	
+R3411	lcm	171	179	40	3	2	2	2	0	0	0	opacity	0			1	-	0	00001878:998	
+R3414	lcm	35	20	40	3	2	2	2	0	0	0	opacity	0			1	-	0	00001878:1006	
+R3419	lcm	122	74	40	3	2	2	2	0	0	0	opacity	0			1	-	0	00001878:1000	
+R3421	lcm	960	540	30	1	1	1	1	0	0	0	move,opacity,scale	0			1	-	0	00001878:672	
+R3429	lcm	816	459	30	1	1	1	1	0	0	0	opacity,rotate,scale	0			1	-	0	00001878:701	
+R3435	lcm	960	540	30	1	1	1	1	0	0	0	move,opacity,scale	0			1	-	0	00001878:676	
+R3441	lcm	789	459	30	1	1	1	1	0	0	0	opacity,rotate,scale	0			1	-	0	00001878:731	
+R3442	lcm	960	540	30	1	1	1	1	0	0	0	move,opacity,scale	0			1	-	0	00001878:680	
+R3448	lcm	816	459	30	1	1	1	1	0	0	0	opacity,rotate,scale	0			1	-	0	00001878:736	
+R3449	lcm	960	540	30	1	1	1	1	0	0	0	move,opacity,scale	0			1	-	0	00001878:678	
+R3454	lcm	816	459	30	1	1	1	1	0	0	0	opacity,rotate,scale	0			1	-	0	00001878:734	
+R3455	lcm	960	540	30	1	1	1	1	0	0	0	move,opacity,scale	0			1	-	0	00001878:684	
+R3456	lcm	764	460	30	1	1	1	1	0	0	0	opacity,rotate,scale	0			1	-	0	00001878:739	
+R3457	lcm	816	459	30	1	1	1	1	0	0	0	opacity,scale	0			1	-	0	00001878:682	
+R3458	lcm	960	540	30	1	1	1	1	0	0	0	move,opacity,scale	0			1	-	0	00001878:674	
+R3463	lcm	782	459	30	1	1	1	1	0	0	0	opacity,rotate,scale	0			1	-	0	00001878:728	
+R3539	lcm	960	540	30	3	2	2	2	0	0	0	opacity,scale	0			2	-	0	000019DD:194,00001FBE:183	
+R3541	lcm	960	540	30	3	2	2	2	0	0	0	opacity,scale	0			0	-	0		
+R3543	lcm	960	540	30	3	2	2	2	0	0	0	opacity,scale	0			2	-	0	000019DD:190,00001FBE:179	
+R3545	lcm	960	540	30	3	2	2	2	0	0	0	opacity,scale	0			3	S	7	000000F2:1046,000019DD:132,00001FBE:15	00000E7B,00000EAF,00000EDF,00000EF6,00000F0D,00000F24,0000156A
+R3547	lcm	960	540	30	3	2	2	2	0	0	0	opacity,scale	0			1	-	0	000019DD:245	
+R3550	lcm	960	540	30	3	2	2	2	0	0	0	opacity,scale	0			2	-	0	000019DD:192,00001FBE:181	
+R3562	lcm	30	30	120	1	1	1	1	0	0	0	rotate	0			3	-	0	00001878:1425,00001878:1692,00002485:16	
+R3572	lcm	30	30	50	3	2	2	2	0	0	0	opacity	0			2	-	0	00001878:1360,00001878:1578	
+R3573	lcm	108	20	8	2	1	1	1	0	0	0	nonuniform,opacity	0			0	-	0		
+R3574	lcm	108	20	8	2	1	1	1	0	0	0	nonuniform,opacity	0			0	-	0		
+R3600	lcm	20	26	70	4	1	1	1	0	0	0	move,nonuniform,scale	0			2	-	0	0000189A:341,000018BF:320	
+R3606	lcm	326	15	150	2	1	1	1	0	0	0	move,nonuniform,opacity,overlap,sameStart,scale	0			2	-	0	0000189A:330,000021E2:941	
+R3607	lcm	350	540	420	7	2	2	2	0	0	0	gap,move,rotate	0			1	-	0	000021E2:978	
+R3612	lcm	23	20	30	2	1	1	1	0	0	0	move,overlap,sameStart	0			3	-	0	0000189A:1071,0000189A:240,0000189A:346	
+R3621	lcm	20	18	40	4	2	2	2	0	0	0	move,opacity,text	0			3	-	0	0000189A:1070,0000189A:228,0000189A:336	
+R3625	lcm	215	40	190	3	1	1	1	0	0	0	move,overlap,sameStart	0			0	-	0		
+R3640	lcm	40	45	60	4	2	2	2	0	0	0	move,opacity,overlap,sameStart,text	0			1	-	0	0000189A:161	
+R3641	lcm	40	45	60	4	2	2	2	0	0	0	move,opacity,overlap,sameStart,text	0			1	-	0	0000189A:163	
+R3650	lcm	700	1370	180	4	2	2	2	0	0	0	overlap	0			0	-	0		
+R3656	lcm	700	1400	180	4	2	2	2	0	0	0	overlap	0			0	-	0		
+R3662	lcm	550	1400	180	1	1	1	1	0	0	0		0			0	-	0		
+R3676	lcm	311	126	240	49	2	2	2	0	0	0	opacity,overlap,sameStart	0			1	L	1	0000001E:3193	live_document_drag_in_viewport
+R3681	lcm	200	50	180	18	2	2	2	0	0	0	opacity,overlap,sameStart,text	0			0	-	0		
+R3700	lcm	18	18	40	2	1	1	1	0	0	0	opacity	0			1	-	0	0000001E:644	
+R3701	lcm	22	22	40	2	1	1	1	0	0	0	opacity	0			3	-	0	0000001E:1579,0000001E:201,0000001E:5099	
+R3721	lcm	25	25	10	1	1	1	1	0	0	0	rotate	0			21	LX	4	0000001E:1090,0000001E:1091,0000001E:1092,0000001E:1093,0000001E:1094,0000001E:1095,0000001E:1096,0000001E:5512,0000001E:5513,0000001E:5514,0000001E:5515,0000001E:5516,0000001E:5517,0000001E:5518,0000001E:555,0000001E:556,0000001E:557,0000001E:558,0000001E:562,0000001E:563,0000001E:564	extra_0000001E,live_document_drag_in_viewport,live_pan_paper_and_dictionary,live_pan_reference_pages
+R4450	lcm	210	118	10	10	1	1	1	0	0	0		0			0	-	0		
+R4697	lcm	900	650	16	8	1	1	1	0	0	0		0			0	-	0		
+R4708	lcm	900	650	16	8	1	1	1	0	0	0	move	0			0	-	0		
+R4760	lcm	800	3094	900	12	5	5	5	0	0	0	gap,move,opacity	0			0	-	0		
+R4762	lcm	799	400	1444	10	3	3	3	0	0	0	gap,move,opacity	0			1	-	0	00001D4A:13	
+R4773	lcm	1200	450	28	5	1	0	0	29	0	0	gap	5	U026,U027,U028,U029,U030	1/0/3,1/5/8,1/10/13,1/20/23,1/25/28	0	-	0		
+R5003	lcm	390	784	17	16	1	1	1	0	0	0	gap	0			0	-	0		
+R5013	lcm	390	784	17	16	1	1	1	0	0	0	gap	0			0	-	0		
+R5413	lcm	1041	1323	16	16	1	1	1	0	0	0		0			0	-	0		
+R5466	lcm	960	540	310	62	3	3	3	0	30	30	gap,move,overlap,sameStart	0			1	X	1	00001A4E:8:68	extra_00001A4E
+R5468	lcm	793	817	17	16	1	1	1	0	0	0	gap	0			0	-	0		
+R5489	lcm	800	2262	600	12	3	3	3	0	0	0	gap,opacity	0			0	-	0		
+R5514	lcm	702	906	17	16	1	1	1	0	0	0	gap	0			0	-	0		
+R5604	lcm	105	32	40	4	2	2	2	0	0	0	move,opacity,text	0			13	L	1	0000001C:1120,0000001C:3790,0000001C:3796,0000001C:3802,0000001C:3808,00001878:1576,00001878:1937,00001878:1954,00001878:1964,00001878:1971,00001878:2064,00001878:582,00001878:950	live_pan_paper_and_dictionary
+R5605	lcm	30	30	30	1	1	1	1	0	0	0	scale	0			6	L	3	0000001C:3792,0000001C:3798,0000001C:3804,0000001C:3810,0000001E:1067,0000001E:5489	live_document_drag_in_viewport,live_pan_paper_and_dictionary,live_pan_reference_pages
+R5609	lcm	960	100	180	4	2	2	2	0	0	0	move,nonuniform,opacity,rectangle,scale	0			1	-	0	0000001E:1621	
+R5610	lcm	40	15	40	4	2	2	2	0	0	0	move,opacity,text	0			2	L	1	0000001E:4722,0000001E:4743	live_pan_paper_and_dictionary
+R5611	lcm	55	15	40	4	2	2	2	0	0	0	move,opacity,text	0			11	L	3	0000001E:1065,0000001E:4720,0000001E:4741,0000001E:5487,00001878:1015,00001878:2201,00001878:2205,00001878:755,00001878:770,00001878:959,00001878:961	live_document_drag_in_viewport,live_pan_paper_and_dictionary,live_pan_reference_pages
+R5612	lcm	300	300	60	2	2	2	2	0	0	0	opacity,rectangle,text	0			0	-	0		
+R5613	lcm	276	24	180	2	2	2	2	0	0	0	opacity,rectangle,text	0			2	-	0	0000001E:1455,0000001E:1460	
+R5617	lcm	100	100	60	7	4	4	4	0	0	0	opacity,overlap,sameStart	0			1	-	0	0000001E:3224	
+R5625	lcm	214	24	180	2	2	2	2	0	0	0	opacity,rectangle,text	0			1	-	0	0000001E:1464	
+R5661	lcm	78	72	1	14	1	1	1	0	0	0	overlap,sameStart	0			2	-	0	0000001E:3342,0000001E:3871	
+R5662	lcm	314	288	1	14	1	1	1	0	0	0	overlap,sameStart	0			1	-	0	0000001E:3304	
+R5688	lcm	320	320	59	15	1	1	1	0	1	1	opacity,overlap,sameStart	0			0	-	0		
+R5689	lcm	960	540	59	1	1	1	1	0	1	1	opacity,rectangle	0			1	-	0	0000001E:3305	
+R5690	lcm	140	40	40	4	2	2	2	0	0	0	move,opacity,text	0			7	L	1	0000001E:627,00001878:1023,00001878:1336,00001878:444,00001878:451,00001878:457,00001878:463	live_pan_paper_and_dictionary
+R5692	lcm	33	35	60	2	1	1	1	0	0	0	move,nonuniform,scale	0			0	-	0		
+R5694	lcm	11	12	60	2	1	1	1	0	0	0	move,nonuniform,scale	0			0	-	0		
+R5696	lcm	100	100	60	3	2	2	2	0	0	0	opacity,overlap,sameStart	0			1	L	1	0000001E:3040	live_document_drag_in_viewport
+R5697	lcm	81	53	80	3	1	1	1	0	1	1	move	0			2	-	0	0000001E:3358,0000001E:5253	
+R5714	lcm	960	540	2401	5	3	3	3	0	0	0	gap,move,opacity,rectangle	0			0	-	0		
+R5715	lcm	960	540	11001	16	3	3	3	0	0	0	gap,move,opacity,overlap,rectangle,scale	0			2	LX	4	0000001E:481,0000001E:963	extra_0000001E,live_document_drag_in_viewport,live_pan_paper_and_dictionary,live_pan_reference_pages
+R5716	lcm	990	570	1801	14	3	3	3	0	0	0	gap,move,opacity,rectangle,rotate,scale	0			2	LX	4	0000001E:480,0000001E:962	extra_0000001E,live_document_drag_in_viewport,live_pan_paper_and_dictionary,live_pan_reference_pages
+R5717	lcm	960	540	2401	7	6	6	6	0	0	0	move,opacity,rectangle	0			2	LX	4	0000001E:479,0000001E:961	extra_0000001E,live_document_drag_in_viewport,live_pan_paper_and_dictionary,live_pan_reference_pages
+R5738	lcm	960	540	199	16	9	9	9	0	3	3	move,nonuniform,opacity,rotate,scale	0			1	X	1	00001A4E:8:40	extra_00001A4E
+R5740	lmt	900	5	1	1	1	1	1	0	0	0	rectangle	0			0	-	0		
+R5820	lcm	900	180	38	1	1	1	1	0	0	0	move	0			1	X	1	00001039:8:3	extra_00001039
+R5922	lcm	350	540	701	7	4	4	4	0	4	4		0			1	S	1	00000E7B:266:7	00000E7B
+R5923	lcm	100	100	60	1	1	1	1	0	0	0	rotate	0			1	S	1	00000F57:11:815	00000F57
+R5924	lcm	960	540	1204	1	1	1	1	0	0	0	scale	0			1	S	1	000009CF:11:337	000009CF
+R5940	lcm	960	540	360	2	1	1	1	0	0	0	move,rotate	0			1	S	1	0000136D:8:7716	0000136D
+R5946	lcm	350	540	49	2	2	2	2	0	0	0		0			1	S	1	000010C3:11:3783	000010C3
+R5953	lcm	960	540	210	4	3	3	3	0	3	3	gap,move,nonuniform,scale	0			1	S	1	00001505:8:1267	00001505
+R6010	lcm	960	540	251	18	17	17	17	0	10	10	gap,rectangle,text	0			1	S	1	000006F9:17:6587	000006F9
+R6016	lcm	960	540	20	7	7	7	7	0	0	0	move,rectangle,text	0			1	S	1	000006F9:17:7061	000006F9
+R6019	lcm	960	540	80	21	21	21	21	0	1	1	rectangle,text	0			1	S	1	000006F9:17:6910	000006F9
+R6028	lcm	960	540	40	20	20	20	20	0	1	1	rectangle,text	0			1	S	1	000006F9:17:6767	000006F9
+R6030	lcm	960	540	40	18	18	18	18	0	1	1	rectangle,text	0			1	S	1	000006F9:17:6651	000006F9
+R6031	lcm	960	540	20	11	11	11	11	0	0	0	move,opacity,rectangle,text	0			1	S	1	000006F9:17:7190	000006F9
+R6032	lcm	960	540	20	21	21	21	21	0	0	0	move,rectangle,text	0			1	S	1	000006F9:17:6957	000006F9
+R6033	lcm	960	540	20	6	6	6	6	0	0	0	move,rectangle	0			1	S	1	000006F9:17:6999	000006F9
+R6034	lcm	960	540	121	5	5	5	5	0	4	4	rectangle	0			1	S	1	000006F9:17:6514	000006F9
+R6052	lcm	960	540	90	2	2	2	2	0	0	0	move,rectangle	0			1	S	1	00000F24:130:3324	00000F24
+R6106	lcm	340	300	80	12	3	3	3	0	0	0	gap,opacity	0			1	S	1	000007BC:8:183	000007BC
+R6107	lcm	340	300	80	12	3	3	3	0	0	0	gap,opacity	0			2	S	1	000007BC:8:675,000007BC:8:854	000007BC
+R6111	lcm	340	300	80	12	3	3	3	0	0	0	gap,opacity	0			3	S	1	000007BC:8:111,000007BC:8:673,000007BC:8:852	000007BC
+R6134	lcm	960	540	190	27	9	8	8	0	1	1	gap,move,opacity,text	3	U033	1/0/50,1/50/160,1/160/190	5	S	4	000004BB:16:989,000004CF:12:1594,000004CF:12:3065,000004F9:11:3088,00000617:8:1135	000004BB,000004CF,000004F9,00000617
+R6136	lcm	960	540	10	2	2	2	2	0	0	0	move,opacity	0			1	-	0	0000001C:202	
+R6137	lcm	960	540	3604	1	1	1	1	0	0	0	rotate	0			1	S	1	00000972:11:2	00000972
+R6142	lcm	500	270	16	4	1	1	1	0	0	0		0			1	-	0	0000001C:173	
+R6147	lcm	500	270	16	4	1	1	1	0	0	0		0			1	-	0	0000001C:172	
+R6149	lcm	250	320	10	2	2	2	2	0	0	0	move,opacity	0			1	-	0	0000001C:162	
+R6151	lcm	960	540	10	2	2	2	2	0	0	0	move,opacity	0			1	-	0	0000001C:188	
+R6153	lcm	135	450	10	2	2	2	2	0	0	0	move,opacity	0			1	-	0	0000001C:216	
+R6154	lcm	960	540	190	27	9	8	8	0	1	1	gap,move,opacity,text	3	U033	1/0/50,1/50/160,1/160/190	2	S	2	000004BB:16:0,000004CF:12:2640	000004BB,000004CF
+R6155	lcm	250	460	10	2	2	2	2	0	0	0	move,opacity	0			1	-	0	0000001C:198	
+R6157	lcm	960	540	10	2	2	2	2	0	0	0	move,opacity	0			1	-	0	0000001C:196	
+R6159	lcm	960	540	10	2	2	2	2	0	0	0	move,opacity	0			1	LC	5	0000001C:200	live_chapter_manual,live_chapter_read_only,live_chapter_skip,live_pan_history,slots_chapter_manual
+R6161	lcm	560	540	10	2	2	2	2	0	0	0	move,opacity	0			1	-	0	0000001C:208	
+R6164	lcm	960	540	190	24	8	8	8	0	1	1	gap,move,opacity,text	0			1	S	1	00000F0D:62:1	00000F0D
+R6167	lcm	255	500	10	2	2	2	2	0	0	0	move,opacity	0			1	-	0	0000001C:206	
+R6169	lcm	960	540	190	24	8	8	8	0	1	1	gap,move,opacity,text	0			1	S	1	00000F0D:56:1	00000F0D
+R6172	lcm	200	450	10	2	2	2	2	0	0	0	move,opacity	0			0	-	0		
+R6175	lcm	200	400	10	2	2	2	2	0	0	0	move,opacity	0			1	-	0	0000001C:212	
+R6177	lcm	960	540	10	2	2	2	2	0	0	0	move,opacity	0			1	-	0	0000001C:182	
+R6179	lcm	188	450	10	2	2	0	0	11	0	0	move,opacity	2	U023,U024	1/0/10,2/0/10	0	-	0		
+R6180	lcm	960	540	180	3	2	2	2	0	0	0	gap,move,opacity,rotate	0			2	S	1	0000050E:11:3924,00000EF6:145:658	0000050E
+R6182	lcm	250	320	10	2	2	2	2	0	0	0	move,opacity	0			1	-	0	0000001C:184	
+R6185	lcm	960	540	10	2	2	2	2	0	0	0	move,opacity	0			1	-	0	0000001C:186	
+R6187	lcm	640	480	60	3	2	2	2	0	0	0	nonuniform,rotate,scale	0			1	S	1	000007D3:11:2820	000007D3
+R6188	lcm	240	450	10	2	2	2	2	0	0	0	move,opacity	0			1	-	0	0000001C:214	
+R6190	lcm	960	540	3604	1	1	1	1	0	0	0	rotate	0			1	-	0	0000103E:11:0	
+R6191	lcm	320	320	10	2	2	2	2	0	0	0	move,opacity	0			1	-	0	0000001C:204	
+R6192	lcm	960	540	290	43	6	6	6	0	12	12	gap,move,opacity,overlap,rectangle,sameStart,scale	0			2	S	1	0000062C:19:1152,00000F24:82:70	0000062C
+R6193	lcm	960	540	360	4	2	2	2	0	0	0	move,opacity	0			0	-	0		
+R6194	lcm	960	540	580	11	2	2	2	0	1	1	opacity	0			1	S	1	0000050E:11:594	0000050E
+R6195	lcm	360	500	10	2	2	2	2	0	0	0	move,opacity	0			1	-	0	0000001C:228	
+R6198	lcm	300	450	10	2	2	2	2	0	0	0	move,opacity	0			1	-	0	0000001C:192	
+R6199	lcm	346	466	10	2	2	2	2	0	0	0	move,opacity	0			1	-	0	0000001C:190	
+R6200	lcm	150	500	10	2	2	2	2	0	0	0	move,opacity	0			1	-	0	0000001C:194	
+R6201	lcm	300	480	30	5	1	1	1	0	0	0		0			1	-	0	0000001C:220	
+R6207	lcm	300	480	30	5	1	1	1	0	0	0		0			1	-	0	0000001C:221	
+R6214	lcm	960	540	250	6	2	2	2	0	0	0	gap,move	0			1	S	1	00000B9F:11:1981	00000B9F
+R6215	lcm	470	370	10	2	2	2	2	0	0	0	move,opacity	0			1	-	0	0000001C:218	
+R6217	lcm	560	540	10	2	2	2	2	0	0	0	move,opacity	0			1	-	0	0000001C:210	
+R6220	lcm	960	540	30	4	4	2	2	0	0	0	move,opacity	2	U031,U032	1/0/30,4/0/30	0	-	0		
+R6260	lcm	320	500	1201	2	1	1	1	0	0	0	nonuniform,scale	0			0	-	0		
+R6276	lcm	364	500	120	1	1	1	1	0	0	0	move,opacity	0			0	-	0		
+R6289	lcm	460	540	60	3	2	2	2	0	0	0	rotate	0			1	S	1	000010C3:11:3865	000010C3
+R6299	lcm	640	540	30	3	1	1	1	0	1	1	move,rotate	0			9	S	1	000014D7:8:1590,000014D7:8:1609,000014D7:8:1612,000014D7:8:1615,000014D7:8:1618,000014D7:8:1649,000014D7:8:1671,000014D7:8:1673,000014D7:8:1688	000014D7
+R6321	lcm	850	540	255	581	6	6	6	0	0	0	gap,move,overlap,rotate,sameStart	0			6	S	3	000014EE:24:1315,00001505:8:10554,00001505:8:1228,00001505:8:4,00001505:8:532,0000151C:8:1678	000014EE,00001505,0000151C
+R6323	lcm	280	480	3	160	2	2	2	0	0	0	move,overlap,rotate,sameStart	0			2	S	2	00001505:8:1453,0000151C:8:5	00001505,0000151C
+R6517	lcm	960	540	70	2	1	1	1	0	0	0	move,opacity,scale	0			1	S	1	00000E01:11:2195	00000E01
+R6518	lcm	960	540	70	2	1	1	1	0	0	0	move,opacity,scale	0			1	S	1	00000E01:11:2259	00000E01
+R6519	lcm	960	540	69	4	2	2	2	0	0	0	move,opacity,scale	0			1	S	1	00000E01:11:2043	00000E01
+R6527	lcm	960	540	40	1	1	1	1	0	0	0	move,opacity,scale	0			2	SLC	5	00000488:34:3065,00000EDF:111:657	00000488,live_chapter_manual,live_chapter_read_only,live_chapter_skip,slots_chapter_manual
+R6530	lcm	960	1500	240	6	2	2	2	0	2	2	gap,move,rectangle,rotate	0			5	S	1	00000F24:130:3449,00000F24:130:3594,00000F24:191:1722,00000F24:88:3614,00000F24:94:1519	00000F24
+R6581	lcm	960	540	40	1	1	1	1	0	0	0	move,opacity,scale	0			1	S	1	00000F0D:179:4193	00000F0D
+R6602	lcm	637	200	60	6	2	2	2	0	0	0	gap,opacity	0			1	S	1	0000156A:192:1010	0000156A
+R6605	lcm	406	510	180	4	2	2	2	0	0	0	opacity	0			1	S	1	0000156A:192:1244	0000156A
+R6643	lcm	640	540	521	21	2	2	2	0	0	0	gap,move	0			1	S	1	00000F24:185:2586	00000F24
+R6646	lcm	640	540	60	3	1	1	1	0	0	0	opacity,rotate	0			1	S	1	00000F24:88:1432	00000F24
+R6659	lcm	960	540	720	11	5	5	5	0	0	0	move,opacity	0			1	S	1	00000F24:124:3480	00000F24
+R6685	lcm	320	480	160	13	2	2	2	0	0	0	gap,opacity	0			2	S	1	00000EF6:35:2368,00000EF6:35:2713	00000EF6
+R6774	lcm	460	495	270	9	2	2	2	120	0	0	gap,opacity,overlap,sameStart,zeroLength	0			14	S	7	00000A7C:11:1085,00000A7C:11:129,00000A7C:11:2179,00000A94:11:3009,00000AC4:19:633,00000AC4:19:790,00000E7B:28:1361,00000E7B:28:2312,00000E7B:34:376,00000E7B:54:7136,00000E7B:88:1164,00000EDF:117:1798,00000F0D:44:4950,00000F24:191:2705	00000A7C,00000A94,00000AC4,00000E7B,00000EDF,00000F0D,00000F24
+R6808	lcm	960	540	150	5	1	1	1	0	0	0	gap,move,overlap,scale	0			1	S	1	00000C38:11:1839	00000C38
+R6902	lcm	960	540	36	15	4	4	4	0	0	0	move,opacity	0			2	S	1	00000E01:11:2938,00000E01:11:3493	00000E01
+R6926	lcm	960	540	802	16	6	4	4	19	1	1	gap,move,opacity,rectangle,text	2	U001	0/587/802,3/363/587	0	-	0		
+R6927	lcm	960	540	802	16	6	4	4	19	1	1	gap,move,opacity,rectangle,text	2	U001	0/604/802,3/403/604	0	-	0		
+R6928	lcm	960	540	802	14	4	4	4	19	1	1	gap,move,opacity,rectangle,text	0			0	-	0		
+R6929	lcm	960	540	802	14	4	4	4	19	1	1	gap,move,opacity,rectangle,text	0			0	-	0		
+R6930	lcm	960	540	802	14	4	4	4	19	1	1	gap,move,opacity,rectangle,text	0			0	-	0		
+R6931	lcm	960	540	802	14	4	4	4	19	1	1	gap,move,opacity,rectangle,text	0			0	-	0		
+R6932	lcm	960	540	802	12	4	4	4	19	1	1	gap,move,opacity,rectangle,text	0			0	-	0		
+R6933	lcm	960	540	802	14	4	4	4	19	1	1	gap,move,opacity,rectangle,text	0			0	-	0		
+R6934	lcm	960	540	802	14	4	4	4	19	1	1	gap,move,opacity,rectangle,text	0			0	-	0		
+R6935	lcm	960	540	802	14	4	4	4	19	1	1	gap,move,opacity,rectangle,text	0			0	-	0		
+R6936	lcm	960	540	802	14	4	4	4	19	1	1	gap,move,opacity,rectangle,text	0			0	-	0		
+R6937	lcm	960	540	802	14	4	4	4	19	1	1	gap,move,opacity,rectangle,text	0			0	-	0		
+R6938	lcm	960	540	802	14	4	4	4	19	1	1	gap,move,opacity,rectangle,text	0			0	-	0		
+R6939	lcm	960	540	802	14	4	4	4	19	1	1	gap,move,opacity,rectangle,text	0			0	-	0		
+R6940	lcm	960	540	802	14	4	4	4	19	1	1	gap,move,opacity,rectangle,text	0			0	-	0		
+R6941	lcm	960	540	802	14	4	4	4	19	1	1	gap,move,opacity,rectangle,text	0			0	-	0		
+R6942	lcm	960	540	802	16	5	4	4	19	1	1	gap,move,opacity,rectangle,text	2	U002	1/360/541,1/541/802	0	-	0		
+R6943	lcm	960	540	802	16	6	4	4	19	1	1	gap,move,opacity,rectangle,text	2	U002	0/600/802,3/403/600	0	-	0		
+R6944	lcm	960	540	802	14	4	4	4	19	1	1	gap,move,opacity,rectangle,text	0			0	-	0		
+R6945	lcm	960	540	802	14	4	4	4	19	1	1	gap,move,opacity,rectangle,text	0			0	-	0		
+R6946	lcm	960	540	260	10	4	4	4	0	0	0	gap,move,opacity,rectangle	0			0	-	0		
+R6947	lcm	960	540	540	14	7	7	7	0	0	0	gap,opacity,overlap,zeroLength	0			1	S	1	00000F0D:185:1	00000F0D
+R6949	lcm	960	540	406	6	2	2	2	0	0	0	opacity,text	0			9	SLC	13	0000020D:15:1,0000037D:11:2326,00000488:52:7,00000522:11:4014,0000057B:11:2654,000008D0:33:1673,00000ADE:11:4068,00000BB7:15:1038,00001AC1:8:2215	0000020D,0000037D,00000488,00000522,0000057B,000008D0,00000ADE,00000BB7,00001AC1,live_chapter_manual,live_chapter_read_only,live_chapter_skip,slots_chapter_manual
+R6950	lcm	960	540	30	2	2	2	2	0	0	0	opacity,rectangle	0			1	-	0	000015DC:1776	
+R6951	lcm	440	150	159	21	10	10	10	0	0	0	gap,move,opacity	0			9	S	1	000015DC:1503,000015DC:1527,000015DC:1778,000015DC:1787,000015DC:1792,000015DC:450,000015DC:477,000015DC:775,00002225:45	00002225
+R6952	lcm	440	150	139	10	4	4	4	0	0	0	move,opacity	0			0	-	0		
+R6954	lcm	960	540	30	2	2	2	2	0	0	0	move,opacity,rectangle	0			1	-	0	000015DC:448	
+R6955	lcm	960	540	30	2	2	2	2	0	0	0	move,opacity,rectangle	0			1	-	0	000015DC:475	
+R6958	lcm	960	540	30	2	2	2	2	0	0	0	move,rectangle	0			1	-	0	000015DC:1525	
+R6961	lcm	960	540	30	2	2	2	2	0	0	0	move	0			0	-	0		
+R6962	lcm	960	540	30	2	2	2	2	0	0	0	move,opacity,rectangle	0			1	-	0	000015DC:1501	
+R6963	lcm	960	540	30	1	1	1	1	0	0	0	scale	0			1	-	0	000015DC:1790	
+R6965	lcm	960	540	30	2	2	2	2	0	0	0	move,opacity,rectangle	0			0	-	0		
+R6966	lcm	960	540	110	7	2	2	2	0	5	5	gap,move,opacity,rotate	0			5	S	5	00000B9F:11:4940,00000E7B:88:2963,00000F24:106:7100,00001505:8:784,0000151C:8:533	00000B9F,00000E7B,00000F24,00001505,0000151C
+R6969	lcm	960	540	360	8	4	4	4	0	0	0	nonuniform,opacity,scale,text	0			0	-	0		
+R6972	lcm	960	540	720	8	2	2	2	0	0	0	gap,move,opacity,rotate	0			1	S	1	0000062C:19:940	0000062C
+R6977	lcm	960	540	120	1	1	1	1	0	0	0	scale	0			0	-	0		
+R6978	lcm	960	540	360	8	4	4	4	0	0	0	nonuniform,opacity,scale,text	0			0	-	0		
+R6979	lcm	960	540	1060	22	4	4	4	0	0	0	gap,move,opacity,scale	0			1	S	1	000004F9:11:2258	000004F9
+R6982	lcm	960	540	610	18	3	3	3	0	1	1	gap,move,opacity	0			1	S	1	00000CCA:47:95	00000CCA
+R7007	lcm	960	540	1002	11	7	7	7	0	4	4	move,opacity,rectangle,rotate	0			1	S	1	000014D7:8:10174	000014D7
+R7008	lcm	960	540	1191	17	7	7	7	0	2	2	gap,move,nonuniform,opacity,overlap,rectangle,rotate,sameStart,scale	0			1	S	1	0000151C:8:4742	0000151C
+R7018	lcm	960	540	602	2	1	1	1	0	0	0		0			5	SX	4	000012AD:12:4,000014BC:8:5620,000014BC:8:6450,0000151C:8:3599,000020F0:8:6	000012AD,000014BC,0000151C,extra_000020F0
+R7027	lcm	960	540	360	4	2	2	2	0	0	0	opacity,rectangle	0			1	S	1	000014BC:8:4842	000014BC
+R7067	lcm	960	540	560	5	2	2	2	0	1	1	gap,nonuniform,opacity,overlap,scale	0			1	S	1	0000151C:8:6685	0000151C
+R7071	lcm	960	540	300	2	2	2	2	0	0	0	scale	0			1	S	1	0000151C:8:6838	0000151C
+R7080	lcm	960	540	2806	6	1	1	1	0	0	0	move	0			1	-	0	00001EC0:32:49	
+R7130	lcm	960	540	180	2	2	2	2	0	0	0	move,nonuniform,scale	0			4	S	2	00001385:8:3335,000013CD:8:5469,00002444:20:11320,00002444:20:63	00001385,000013CD
+R7131	lcm	960	540	180	2	2	2	2	0	0	0	move,nonuniform,scale	0			4	S	4	00001385:8:2255,0000139D:8:1545,000013CD:8:5335,0000151C:8:3567	00001385,0000139D,000013CD,0000151C
+R7134	lcm	960	540	5	2	2	2	2	0	0	0		0			2	SX	2	0000125E:8:2731,000020C0:8:508	0000125E,extra_000020C0
+R7135	lcm	960	540	120	6	2	2	2	0	1	1	overlap,rotate,sameStart	0			2	SX	2	0000125E:8:2796,000020C0:8:539	0000125E,extra_000020C0
+R7136	lcm	960	540	120	6	2	2	2	0	1	1	overlap,rotate,sameStart	0			1	S	1	0000125E:8:2933	0000125E
+R7137	lcm	960	540	422	10	3	3	3	0	2	2	gap,move,nonuniform,overlap,rotate,sameStart	0			2	SX	2	0000125E:8:3071,000020C0:8:601	0000125E,extra_000020C0
+R7146	lcm	960	540	520	7	2	2	2	0	0	0	opacity	0			1	S	1	00001414:8:3416	00001414
+R7156	lcm	960	540	340	9	2	2	2	0	0	0	gap,opacity	0			12	SX	8	0000136D:8:6618,0000142B:8:3749,00001505:8:206,00001505:8:616,00001505:8:9794,0000151C:8:1841,0000151C:8:3109,0000156A:20:1020,0000156A:28:674,00001D40:8:778,00001D6F:8:823,00002473:11:5610	0000136D,0000142B,00001505,0000151C,0000156A,00002473,extra_00001D40,extra_00001D6F
+R7270	lcm	960	540	1202	1	1	1	1	0	0	0	scale	0			1	S	1	00000600:11:758	00000600
+R7335	lcm	960	540	211	2	1	1	1	0	0	0	scale	0			1	S	1	0000050E:11:3919	0000050E
+R7378	lcm	960	540	299	5	3	3	3	0	0	0	gap,opacity,rectangle	0			0	-	0		
+R7383	lcm	960	540	360	4	3	1	1	150	0	0	opacity	2	U033	1/0/180,3/331/360	0	-	0		
+R7385	lcm	640	540	640	146	3	3	3	0	0	0	gap,opacity,overlap,sameStart	0			2	-	0	00001A03:778,00001A03:819	
+R7388	lcm	960	540	340	19	3	3	3	0	0	0	gap,move,overlap,rotate	0			2	LCM	8	00001A03:30,00001A03:821	choices_00001973_0,choices_00001973_1,live_chapter_manual,live_chapter_read_only,live_chapter_skip,live_pan_history,live_pan_navigator,slots_chapter_manual
+R7394	lcm	50	55	40	2	1	1	1	0	0	0	opacity	0			1	-	0	00001A03:613	
+R7395	lcm	25	25	60	2	1	1	1	0	0	0	opacity	0			1	-	0	00001A03:615	
+R7396	lcm	17	17	90	2	1	1	1	0	0	0	opacity	0			1	-	0	00001A03:617	
+R7448	lcm	960	540	300	8	3	3	3	0	0	0	gap,opacity,overlap,rectangle	0			2	-	0	00001A03:72,00001A03:823	
+R7459	lcm	996	560	1055	17	2	2	2	0	0	0	gap,move,opacity,overlap,scale	0			2	-	0	00001A03:731,00001A03:825	
+R7462	lcm	960	540	300	8	3	3	3	0	0	0	gap,opacity,overlap,rectangle	0			2	M	2	00001A03:74,00001A03:824	choices_00001B3B_0,choices_00001B3B_1
+R7470	lcm	960	540	900	5	3	3	3	0	0	0	opacity	0			0	-	0		
+R7472	lcm	960	540	1091	24	3	3	3	0	0	0	gap,move,nonuniform,opacity,overlap,sameStart,scale	0			2	M	2	00001A03:753,00001A03:832	choices_00001EA4_0,choices_00001EA4_1
+R7481	lcm	960	540	80	12	8	8	8	0	0	0	gap,rectangle,rotate	0			1	-	0	00001A03:822	
+R7483	lcm	960	540	30	4	2	2	2	0	0	0	rectangle	0			1	-	0	000015E3:2021	
+R7484	lcm	960	540	36	4	2	2	2	0	0	0	rectangle	0			1	-	0	000015E3:2071	
+R7485	lcm	960	540	36	4	2	2	2	0	0	0	rectangle	0			1	-	0	000015E3:2080	
+R7552	lcm	960	540	660	10	4	4	4	0	0	0	gap,nonuniform,opacity,overlap,scale	0			0	-	0		
+R7576	lcm	960	540	120	2	2	2	2	0	0	0		0			1	S	1	0000156A:200:2713	0000156A
+R7577	lcm	960	540	20	2	2	2	2	0	0	0		0			1	S	1	0000156A:200:3106	0000156A
+R7595	lcm	960	540	601	2	1	1	1	0	0	0	move,scale	0			1	S	1	0000156A:200:3415	0000156A
+R7623	lcm	960	540	601	11	2	2	2	0	0	0	gap,opacity,overlap,sameStart	0			2	S	2	000014D7:8:7644,0000156A:76:718	000014D7,0000156A
+R7643	lcm	960	540	500	3	2	2	2	0	0	0	move	0			1	S	1	000016AE:11:3	000016AE
+R7779	lcm	960	540	180	3	2	2	2	0	0	0	opacity,overlap,sameStart	0			1	S	1	000006F9:17:6385	000006F9
+R7798	lcm	960	540	602	10	2	2	2	0	0	0	gap	0			2	S	2	000001E1:33:964,000001E3:24:1217	000001E1,000001E3
+R7803	lcm	960	540	348	12	4	4	4	0	1	1	gap,move,opacity,overlap,rectangle,rotate,sameStart	0			2	S	1	00000366:11:3093,00000EAF:74:698	00000366
+R7809	lcm	960	540	480	1	1	1	1	0	0	0	move,nonuniform,rotate,scale	0			1	-	0	00000E7B:235:264	
+R8049	lcm	960	1925	600	3	2	2	2	0	0	0	opacity,overlap,sameStart	0			1	-	0	00002444:32:3	
+R8051	lcm	960	1925	600	4	3	3	3	0	0	0	opacity,overlap,sameStart	0			1	-	0	00002444:32:118	
+R8052	lcm	960	540	600	3	2	2	2	0	0	0	opacity,overlap,sameStart	0			2	-	0	00002444:32:1507,00002444:32:4506	
+R8141	lcm	960	540	120	3	2	2	2	0	0	0	gap,move	0			1	S	1	00000C38:11:1652	00000C38
+R8292	lmt	960	540	30	1	1	1	1	0	0	0	scale	0			1	S	1	000001E1:33:1265	000001E1
+R9295	lcm	640	480	1	5	5	5	5	0	0	0	move,rectangle	0			0	-	0		

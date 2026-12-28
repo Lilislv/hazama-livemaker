@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <IsPackable>false</IsPackable>
+    <UseMicrosoftTestingPlatformRunner>true</UseMicrosoftTestingPlatformRunner>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="xunit.v3" PrivateAssets="all" />
+    <PackageReference Include="Microsoft.Testing.Platform.MSBuild" PrivateAssets="all" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/LiveMaker.Core/LiveMaker.Core.csproj" />
+    <ProjectReference Include="../../src/LiveMaker.Media/LiveMaker.Media.csproj" />
+    <ProjectReference Include="../../src/LiveMaker.Cli/LiveMaker.Cli.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="../TestArtifacts.cs" Link="TestSupport/TestArtifacts.cs" />
+    <Compile Include="../LftFixture.cs" Link="TestSupport/LftFixture.cs" />
+    <None Include="../fixtures/**/*" Link="fixtures/%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <Using Include="Xunit" />
+  </ItemGroup>
+</Project>

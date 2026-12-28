@@ -1,0 +1,149 @@
+P6-STEP4B probes:
+  resume-official-title: slot23 creates the menu from official callee PC0; resume-title-wait loads the
+    same route at suspended Wait71 (slot57). Hold past 22s: sunset and all six choices must remain.
+    before-selection.png, 800ms hover, hover-before-down.png, lines 88/92/100, title 41, slot51, Terminate/0.
+  title-native-write: fresh stock title, timer saves slot54 while caller is at Wait71. Require title-snapshot(7)
+    Terminate AND final official shutdown page line0 Calc, exit 0. A shutdown callback alone is insufficient.
+  resume-native-title: import 54, return from callback, hover/click and branch as above, new slot56, Terminate/0.
+    Compare-TitleControl.ps1 -Results <results-directory> writes both native scene trees and a field diff.
+  resume-true-portrait: hold Ctrl, select the first ending choice, continue past 3C9E and the credits;
+    first branch 30CF(471), genuine 30CF(567) ruins/Elza/expression events, endpoint.png + save:true-portrait.gal,
+    new slot52, resume-portrait(6) Terminate and exit 0. Require the authored 000000FD(34) Idle handler
+    and logical/portrait.json observation=whole: visible body, hair, dress and independently matching
+    hair/skin/dress samples in the saved GAL and endpoint-canvas.png. Keep endpoint.png for human review.
+  resume-true-portrait-feedback: same positive contract; old input with only the native HPMP Idle field
+    copied from the newly generated slot. resume-portrait-missing-idle is its explicit negative control:
+    original 73566ba bytes, same game and actions, expected eyes-only (not a pass for either positive).
+  clip-nested (Sweep): x240..294 visible, no B above y100. Compare the four device clicks
+    in order: inside, paint-clipped only, outside outer right, outside outer top. Inspect B callbacks
+    in new slot53 (2; regular input slot18: 1); require input-final.gal, entry-input Terminate and exit 0.
+  All clicks use the LPB canvas inside the visible TBasePanel; result.actions.target includes screen,
+    panel and captured-window coordinates. Paired feedback probes are available when that slot is present.
+
+P6-STEP4 explicit continuations (not included in the default/Sweep budgets):
+  resume-official: direct load of current Player slot0; next actual short-ending message page, then new slot50.
+  resume-sample: current Player slot0; pass the original message-end wait before the line363 Jump and new slot50.
+  resume-synthetic: load slot14; verify live timer, DB and value; return through three callers to create slot24.
+  resume-push-player, resume-push-native: same non-empty PushVar/DB contract, Player or original-generated input.
+  Errors are recorded as observed, including dialog body, source, buttons and screenshot. Returning to title is not a pass.
+
+P6-KIT6: full user media pages and readable/clickable user controls
+
+Default/Sweep estimates for this build are recorded in build-info.json.
+  media-full-directshow: exact user video.lsb (MPG/AVI, UseWMP=0), slot40.
+  media-full-wmp: exact user video-wmp.lsb (WMV, UseWMP=1), slot47.
+  Both retain normal/overlay, pause/resume, MediaPlay replay and a 1000ms MovieStop fade followed by an explicit 1300ms wait.
+  All authored GAL captures plus the exit endpoint are required. Inspect window
+  captures for video/phase text; WMP GAL may omit its video surface.
+  Sweep media-click-directshow runs the same page and clicks the first overlay
+  at +6800ms, requiring the video-click.lsb ObjDel callback.
+  media-click-wmp sends the same click but records the screen-point window
+  class/title/process. The original WMP result is an explicit expected-limit
+  when the click belongs to the game process, the page reaches
+  entry-video-wmp.lsb(2), exit=0, slot47 and captures exist, and no
+  video-click.lsb callback appears. If the callback appears, status is complete.
+  The manifest records fullMediaPage/fullMediaSha256 for source equivalence.
+  media-wait-directshow / media-wait-wmp are Sweep-only copies with the original
+  MovieStop Wait=TRUE. They stop at the first full-page MovieStop on the sample
+  runtime; the exact native-limit point is the page/line/type MovieStop, not a
+  generic Movie line.
+
+User-page review before delivery
+  focus-continue / focus-pause: visible Finish text, tick/x/audio status; click
+  produces Finish received, then natural entry-focus Terminate after save commit.
+  input: labelled A/B/Finish; B straddles the yellow parent boundary; Event counter.
+  host: Cursor/Fade/Finish labels, hover/press state, cursor count and fade status.
+  visual-input: Map SELECT region/count below the image, Memo text/byte length,
+  Wave click count. Native smoke requires MAPIN, SELECT and the Wave callback as
+  well as slot36.
+  map-probe-large / map-probe-short / map-probe-utf8 / map-probe-select are
+  short default device probes. They distinguish a large rectangle, name-length
+  and UTF-8 payload variants, and a map with only SELECT configured.
+  host-functions (Sweep): readable controls before the first file dialog; capture
+  the dialog and stop at that expected checkpoint. Real dialog/IME work is human.
+  Review these PNGs visually; execution completion alone is not visual approval.
+
+Retained round-4 reference details:
+
+official-sample / official-modern
+  Full recompiled official entry. Original title line 8 contains six event glyphs:
+  MENUDISABLED, PLAYSND, CREATECG, WAITPLAY CLICK, CHANGECG, empty EVENT.
+  The compiler now emits TpWord102 for this content. A device click at (620,460),
+  1500ms after TextIns is observed, advances the CLICK wait. The coordinator has
+  confirmed both runtimes display the full title, logo and six menu choices.
+  Close only after the title menu line 71 has >=3 hits spanning >=1200ms, with no
+  pages other than the menu and idle handler in between. Sample nonwhite pixels
+  and save captures/title-ready.png immediately before requesting close.
+  result.json records closeCheckpoint, visualSampleMs and visualSampleCapture.
+  Coordinator fix dd5efe9 samples the same BitBlt/GetDIBits pixels used by captures.
+  Round 3 rerun confirmed complete in both runtimes, nonwhite=8343/9512 and exit=0.
+
+transient-cold / transient-warm
+  The original page omitted FONTCOLOR (black text on a black stage). Both rows
+  now have explicit white normal/yellow hover text, contrasting backgrounds,
+  Arial 24, 12px margins and 16px line spacing. Labels: Cold load / Warm load.
+  Clicks: cold (110,128), warm (110,164). Player pixel/hit tests cover both rows.
+  A complete warm run MUST visit the final Calc in transient-warm.lsb (creation
+  of the new mem background). A cold run MUST NOT visit transient-warm.lsb.
+  Prior eefdf96 warm reached the endpoint but actually selected the cold row.
+  Round 3 ddf0164 confirmed the actual cold and warm branches both pass.
+
+  video-wmp / video-wmv-loose / video-wmv (short controls, all in Sweep)
+  Identical WMV bytes and smoke.lsb; both explicitly set Video/UseWMP=0.
+  Loose: timecode.wmv exists only beside Verify.exe, absent from its VF archive.
+  Archive control: timecode.wmv is VF None (1), with no loose override.
+  Round 3 confirmed both DirectShow cases stall at smoke.lsb(0) Movie, with no
+  dialogs, crash or native save frame. The same WMV completes through WMP.
+  Independent I386 tests cover the original plus WMV1/WMV2, silent/WMAv2, GOP1/50,
+  indexed/nonseekable/no-index variants, and MPG/AVI controls. RenderFile, forced
+  AsyncReader and mandatory RGB24/VideoInfo SampleGrabber all complete.
+  Pipe output still has an index in this FFmpeg; true index-free controls remove
+  only the tail Simple Index and patch file length, preserving encoded packets.
+  Static live.dll analysis found an explicit WM ASF Reader + old KeyProvider site
+  and custom RGB24 renderer, unlike its MPG/AVI source path. The precise hanging
+  call is not identified; do not blame RGB24, KeyProvider or all 32-bit DirectShow.
+  WMP is the confirmed native execution reference. Original WMV
+  bytes are retained; no new encoding has been proven to fix the original runtime.
+  The manual offers optional movie archiving and the UseWMP=1 fallback; it does
+  not state that every WMV must be loose. The Player uses FFmpeg on decoded bytes
+  cached to a real temporary file and does not inherit the native stream path.
+
+Expected native limit contract
+  video-wmv / video-wmv-loose declare the old DirectShow WMV Movie(0) limit;
+  media-wait-directshow / media-wait-wmp declare the full-page first MovieStop
+  Wait=TRUE limit. media-click-wmp declares the WMP child-window click limit.
+  Match only the declared page/line/type signature:
+  Movie/MovieStop limits require threshold reached, forced stop, exit=0, window
+  capture present, the slot and all authored captures after the first MovieStop
+  absent, and no dialog, launch/input/evidence error. Captures before the
+  matched stop are valid partial evidence. The WMP click limit instead requires
+  the full entry-video-wmp.lsb(2) tail, exit=0, slot47/captures, a game-process
+  click window, and no video-click.lsb callback. Preserve observedStatus=stopped
+  for the former and complete for the latter; matched status=expected-limit,
+  nativeLimitMatched=true, failure=false. A callback remains complete. A wrong
+  tail or any other evidence deviation remains a failure.
+  Crash, dialog, deadline, wrong tail, natural early exit and incomplete output
+  after Movie remain failures. A genuinely improved run remains complete.
+  summary.json/txt count complete, expected waits, matched limits and failures.
+The previous round-3 plan (15/29) took ~206s / ~247s; KIT6 has a different plan.
+  build/native-dshow contains the standalone diagnostic sources and reproduction.
+
+Source provenance
+  build/NativeSmokeBuilder.cs is the exact generator. games/<id>/source/ contains
+  generated LSC for short variants. Full commands are in native/command-map.json;
+  independent audit checks every map row, mask, TpWord reference and jump target.
+  The four temporary TextIns/message/background discriminators are retired after
+  native confirmation. Both full title flows and four Sweep lpm-* controls remain.
+
+Save / video
+  All active synthetic save endpoints wait >=1200ms before Terminate/Exit.
+  Streaming OGG/WAV/WMA/MP3/MPG/MPEG/WMV/ASF/AVI use VF None (1), not Zlib (0).
+  MIDI remains compressed (sample MID used EncryptedZlib); each video still runs
+  in its own process. video-loose preserves the loose MPG comparison.
+  logical/smoke-video.png and frames.json come from native save:smoke-video.gal.
+  frameVisible means >16 RGB colors and >1000 nonblack pixels in this timecode
+  fixture. This is a usable still-frame check, not proof of motion/audio sync.
+  Round 2 WMP had one color/zero nonblack pixels; overlay had nine colors/ten
+  nonblack pixels. Their video surface is not represented in this native GAL.
+  Their frameVisible result is recorded separately from execution completion;
+  retain the window captures for visual review rather than concluding no playback.

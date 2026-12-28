@@ -1,0 +1,266 @@
+script	group	reasons	unseen_events	unique_chains	sole_variants	first_events
+00002444	survey	event_gap,sole_variant,unique_chain	1850	24	CHANGECG:gal:NORMAL:6:timed,DELETECG:21!:timed	00002444:20:0,00002444:20:1,00002444:20:2
+0000034C	survey	event_gap	718	0		0000034C:11:0,0000034C:11:1,0000034C:11:2
+000021E2	extra	event_gap,interaction,unique_chain	619	40		000021E2:53:0,000021E2:53:1,000021E2:53:2
+000005C1	survey	event_gap,unique_chain	518	2		000005C1:11:0,000005C1:11:1,000005C1:11:2
+00000024	survey	event_gap,missing_image,sole_variant,unique_chain	313	5	CREATECG:lcm:SCRAP:1:timed	00000024:22:0,00000024:39:0,00000024:39:1
+000001DB	survey	event_gap,no_target,sole_variant,unique_chain	288	12	MESON:1000	000001DB:15:1600,000001DB:21:0,000001DB:21:1
+0000001C	shared	event_gap,no_target,sole_variant,unique_chain	194	2	CREATECG:lcm:REPEAT:17:timed,MESOFF:50	0000001C:2199:0,0000001C:2199:1,0000001C:2199:2
+00002450	survey	event_gap	194	0		00002450:18:0,00002450:18:1,00002450:18:2
+00000EDF	survey	event_gap,sole_variant,unique_chain	174	40	DELETECG:29:instant,DELETECG:29:timed,MOTION:11:INC:PASS	00000EDF:53:5341,00000EDF:77:1138,00000EDF:95:0
+00000F24	survey	event_gap,sole_variant,unique_chain	171	41	CREATECG:color:NORMAL:33:timed,CREATECG:lcm:SCRAP:1:instant,DELETECG:7!:timed	00000F24:82:0,00000F24:82:1,00000F24:82:2
+00001CA0	extra	event_gap,interaction,unique_chain	122	8		00001CA0:352:0,00001CA0:352:1,00001CA0:352:2
+00000EF6	survey	event_gap,sole_variant,unique_chain	120	15	CHANGECG:gal:NORMAL:21:timed,DELETECG:21:timed	00000EF6:66:5350,00000EF6:66:5354,00000EF6:66:5395
+0000189A	shared	event_gap,indent,no_target,unique_chain	113	7		0000189A:36:0,0000189A:36:1,0000189A:36:2
+00000EAF	survey	event_gap,unique_chain	112	31		00000EAF:58:0,00000EAF:58:1,00000EAF:62:0
+00001878	other	event_gap,no_target,no_update_text,unique_chain	110	2		00001878:1118:0,00001878:1118:1,00001878:1118:2
+000008B9	survey	event_gap,sole_variant	101	0	CREATECG:gal:WAIT:2:timed	000008B9:22:0,000008B9:22:19,000008B9:22:21
+00000E7B	survey	event_gap,sole_variant,unique_chain	96	45	PLAYMOVIE:281:REPEAT:FALSE:0	00000E7B:28:112,00000E7B:34:5573,00000E7B:54:1968
+00000F0D	survey	event_gap,sole_variant,unique_chain	94	19	CHANGECG:gal:NORMAL:32!:timed,CREATECG:gal:NORMAL:19:timed,CREATECG:gal:NORMAL:32!:timed	00000F0D:56:4868,00000F0D:56:4970,00000F0D:173:0
+0000156A	survey	event_gap,sole_variant,unique_chain	93	49	CHANGECG:gal:NORMAL:5!:timed,CHANGECG:gal:REPEAT:1:instant	0000156A:40:1588,0000156A:40:1629,0000156A:142:0
+00001AFE	other	event_gap,sole_variant	91	0	CREATECG:gal:NORMAL:32:instant	00001AFE:8:0,00001AFE:8:1,00001AFE:8:2
+000001E5	survey	event_gap,unique_chain	87	10		000001E5:35:0,000001E5:35:1,000001E5:35:2
+0000088B	survey	event_gap	87	0		0000088B:22:0,0000088B:22:17,0000088B:22:45
+00001C4D	other	event_gap,unique_chain	86	8		00001C4D:8:0,00001C4D:8:1,00001C4D:8:3
+00001EC0	other	event_gap,unique_chain	83	5		00001EC0:8:0,00001EC0:8:1,00001EC0:8:3
+00000A48	survey	event_gap	73	0		00000A48:32:0,00000A48:32:20,00000A48:32:51
+00001A6B	extra	event_gap,unique_chain	72	3		00001A6B:8:0,00001A6B:8:1,00001A6B:8:2
+000008D0	survey	event_gap,sole_variant,unique_chain	69	10	CHANGECG:lcm:SCRAP:none:instant,CREATECG:gal:WAIT:12:timed	000008D0:19:0,000008D0:19:1,000008D0:19:2
+0000020B	survey	event_gap,unique_chain	64	2		0000020B:31:0,0000020B:31:1,0000020B:31:2
+000021BD	extra	event_gap	57	0		000021BD:21:0,000021BD:21:1,000021BD:21:2
+000000F2	shared	event_gap,unique_chain	53	1		000000F2:615:0,000000F2:615:1,000000F2:619:0
+00000916	survey	event_gap,unique_chain	52	1		00000916:25:0,00000916:25:14,00000916:25:31
+00001984	other	event_gap,unique_chain	47	5		00001984:8:0,00001984:8:1,00001984:8:3
+000001E1	survey	event_gap,sole_variant,unique_chain	42	21	CHANGECG:lmt:NORMAL:1:instant	000001E1:21:0,000001E1:21:11,000001E1:21:19
+000022CA	other	event_gap	42	0		000022CA:41:0,000022CA:41:2,000022CA:41:3
+000015C2	extra	event_gap,interaction,unique_chain	40	1		000015C2:8:0,000015C2:8:1,000015C2:8:15
+0000001E	extra	control,event_gap,no_target,sole_variant,unique_chain	39	1	SAVELOADDISABLE	0000001E:1278:12,0000001E:1278:13,0000001E:1333:0
+000004CF	survey	event_gap,unique_chain	33	6		000004CF:25:0,000004CF:25:1,000004CF:25:2
+00001E1B	other	event_gap	31	0		00001E1B:26:215,00001E1B:26:216,00001E1B:26:217
+000016C3	other	event_gap,unique_chain	30	4		000016C3:122:0,000016C3:122:1,000016C3:122:2
+00002325	other	event_gap,unique_chain	28	7		00002325:27:29,00002325:27:30,00002325:33:0
+000018BF	extra	event_gap,unique_chain	27	3		000018BF:257:1,000018BF:257:3,000018BF:257:4
+00001E29	extra	event_gap,interaction,unique_chain	27	3		00001E29:34:215,00001E29:34:216,00001E29:34:217
+00001E0F	other	event_gap	27	0		00001E0F:26:215,00001E0F:26:216,00001E0F:26:217
+0000228D	other	event_gap	22	0		0000228D:8:0,0000228D:8:1,0000228D:8:2
+00001B5D	other	event_gap,unique_chain	19	1		00001B5D:14:0,00001B5D:14:1,00001B5D:14:2
+00001E47	other	event_gap,unique_chain	19	1		00001E47:29:0,00001E47:29:1,00001E47:29:2
+000015DC	other	event_gap	19	0		000015DC:504:0,000015DC:504:1,000015DC:504:2
+00001E03	other	event_gap	19	0		00001E03:16:0,00001E03:16:1,00001E03:16:2
+000017EC	other	event_gap	17	0		000017EC:14:0,000017EC:14:1,000017EC:14:2
+000021D5	other	event_gap	17	0		000021D5:25:0,000021D5:25:1,000021D5:25:2
+000002F8	survey	event_gap,unique_chain	15	1		000002F8:18:0,000002F8:18:1,000002F8:18:6
+00000001	other	event_gap,unique_chain	13	2		00000001:13:0,00000001:13:1,00000001:13:3
+00001D5F	extra	event_gap,interaction	10	0		00001D5F:75:215,00001D5F:75:216,00001D5F:75:217
+00002330	extra	event_gap,interaction,unique_chain	8	1		00002330:61:215,00002330:61:216,00002330:61:217
+00000FCF	survey	event_gap,unique_chain	6	6		00000FCF:89:0,00000FCF:89:1,00000FCF:89:2
+0000103E	other	event_gap	4	0		0000103E:11:0,0000103E:11:1,0000103E:11:3
+000015E3	other	control,event_gap,sole_variant	4	0	SAVELOADENABLE	000015E3:803:1,000015E3:1895:0,000015E3:1895:1
+00001073	extra	unique_chain	0	39		
+0000062C	survey	sole_variant,unique_chain	0	22	DELETECG:17!:timed	0000062C:19:1625
+000009B7	survey	unique_chain	0	19		
+0000082F	survey	unique_chain	0	17		
+00001A4E	extra	unique_chain	0	15		
+000005D6	survey	control,sole_variant,unique_chain	0	14	LOCK,UNLOCK	000005D6:11:3423,000005D6:11:3476
+00000656	survey	unique_chain	0	14		
+000014D7	survey	sole_variant,unique_chain	0	14	CREATECG:gal:NORMAL:33!:instant	000014D7:8:1790,000014D7:8:1849
+000014EE	survey	sole_variant,unique_chain	0	14	CREATECG:gal:NORMAL:12:instant	000014EE:24:1301
+0000151C	survey	sole_variant,unique_chain	0	14	CHANGECG:color:NORMAL:12:timed	0000151C:8:3741
+000001DD	survey	unique_chain	0	13		
+000004F9	survey	unique_chain	0	13		
+00000B9F	survey	unique_chain	0	13		
+00000E49	survey	unique_chain	0	13		
+0000136D	survey	unique_chain	0	12		
+00002340	survey	sole_variant,unique_chain	0	12	CREATECG:gal:REPEAT:14:timed	00002340:11:2080
+00000564	survey	unique_chain	0	11		
+000013CD	survey	sole_variant,unique_chain	0	11	CREATECG:lcm:NORMAL:15:instant	000013CD:8:5335,000013CD:8:5469
+00001533	survey	unique_chain	0	11		
+0000020D	survey	unique_chain	0	10		
+000004E3	survey	sole_variant,unique_chain	0	10	CHANGECG:gal:NORMAL:12:instant,MESOFF:200	000004E3:27:1231,000004E3:27:2423
+0000066B	survey	unique_chain	0	10		
+00002427	survey	unique_chain	0	10		
+000002FA	survey	unique_chain	0	9		
+00000488	survey	sole_variant,unique_chain	0	9	CHANGECG:lcm:WAIT:1:instant	00000488:52:7
+0000181F	extra	unique_chain	0	9		
+000001E3	survey	unique_chain	0	8		
+000004BB	survey	unique_chain	0	8		
+00000641	survey	sole_variant,unique_chain	0	8	PLAYMOVIE:256:NORMAL:FALSE:100	00000641:11:332
+00000BB7	survey	unique_chain	0	8		
+00000E19	survey	unique_chain	0	8		
+0000110D	survey	unique_chain	0	8		
+000006F9	survey	sole_variant,unique_chain	0	7	CHANGECG:color:NORMAL:20:timed,CREATECG:color:NORMAL:20:timed	000006F9:17:426,000006F9:17:5534,000006F9:17:5696
+000007D3	survey	unique_chain	0	7		
+00000A62	survey	sole_variant,unique_chain	0	7	CREATECG:gal:NORMAL:6:timed	00000A62:11:1251
+0000242E	survey	unique_chain	0	7		
+000005EB	survey	unique_chain	0	6		
+00000600	survey	unique_chain	0	6		
+00000846	survey	unique_chain	0	6		
+00000944	survey	unique_chain	0	6		
+000009FE	survey	unique_chain	0	6		
+00000A18	survey	sole_variant,unique_chain	0	6	CHANGECG:color:NORMAL:15:timed	00000A18:11:3950
+00000B57	survey	sole_variant,unique_chain	0	6	PLAYMOVIE:281:REPEAT:FALSE:255	00000B57:19:357
+00000C38	survey	unique_chain	0	6		
+00000E01	survey	unique_chain	0	6		
+00000E61	survey	unique_chain	0	6		
+000010F5	survey	unique_chain	0	6		
+000011E3	survey	unique_chain	0	6		
+00001505	survey	sole_variant,unique_chain	0	6	CHANGECG:color:NORMAL:16:timed,CHANGECG:color:NORMAL:33:timed,DELETECG:33!:timed	00001505:8:533,00001505:8:1272,00001505:8:8967
+00001C5D	survey	unique_chain	0	6		
+00001C8C	extra	interaction,unique_chain	0	6		
+00002473	survey	sole_variant,unique_chain	0	6	CHANGECG:color:NORMAL:32!:timed	00002473:11:3674
+00000366	survey	sole_variant,unique_chain	0	5	CHANGECG:lcm:REPEAT:20:timed	00000366:11:2290
+00000617	survey	unique_chain	0	5		
+0000095B	survey	unique_chain	0	5		
+0000142B	survey	unique_chain	0	5		
+000014BC	survey	unique_chain	0	5		
+00001D0E	extra	unique_chain	0	5		
+00002225	survey	unique_chain	0	5		
+0000037D	survey	unique_chain	0	4		
+000003AE	extra	unique_chain	0	4		
+000003B4	extra	unique_chain	0	4		
+000006E0	survey	unique_chain	0	4		
+000008E8	survey	unique_chain	0	4		
+00000900	survey	unique_chain	0	4		
+00000CFA	survey	unique_chain	0	4		
+00000D11	survey	sole_variant,unique_chain	0	4	CHANGECG:gal:NORMAL:3:timed,CREATECG:color:NORMAL:20:instant	00000D11:11:2828,00000D11:11:2833
+00000F57	survey	unique_chain	0	4		
+00000F6F	survey	unique_chain	0	4		
+0000104E	survey	unique_chain	0	4		
+000010C3	survey	unique_chain	0	4		
+000010DD	survey	sole_variant,unique_chain	0	4	CREATECG:gal:NORMAL:9:timed	000010DD:11:546
+00001214	survey	unique_chain	0	4		
+00001D17	extra	sole_variant,unique_chain	0	4	PLAYMOVIE:343:REPEAT:FALSE:0,QUAKE:WAVE:1	00001D17:8:187,00001D17:8:630
+00002013	extra	unique_chain	0	4		
+000020A2	extra	unique_chain	0	4		
+000020EA	extra	unique_chain	0	4		
+00002317	extra	interaction,unique_chain	0	4		
+000001E7	survey	unique_chain	0	3		
+000003A8	extra	unique_chain	0	3		
+0000050E	survey	sole_variant,unique_chain	0	3	CREATECG:gal:NORMAL:17!:timed	0000050E:11:257
+000007BC	survey	unique_chain	0	3		
+000008A2	survey	sole_variant,unique_chain	0	3	CHANGECG:gal:WAIT:3:timed,DELETECG:3:timed	000008A2:8:1920,000008A2:8:1921
+00000972	survey	unique_chain	0	3		
+00000AC4	survey	sole_variant,unique_chain	0	3	DELETECG:38:timed	00000AC4:11:999
+00000B87	survey	unique_chain	0	3		
+00000C68	survey	unique_chain	0	3		
+00000DE9	survey	unique_chain	0	3		
+0000107B	survey	unique_chain	0	3		
+00001184	survey	unique_chain	0	3		
+000012C5	survey	unique_chain	0	3		
+00001325	survey	unique_chain	0	3		
+000013FD	survey	unique_chain	0	3		
+00001867	other	unique_chain	0	3		
+00001C1D	extra	unique_chain	0	3		
+000020F0	extra	unique_chain	0	3		
+0000235A	extra	unique_chain	0	3		
+0000240C	survey	unique_chain	0	3		
+00002439	survey	unique_chain	0	3		
+000004A7	survey	unique_chain	0	2		
+00000538	survey	sole_variant,unique_chain	0	2	CREATECG:gal:NORMAL:5!:timed	00000538:11:1849
+00000595	survey	unique_chain	0	2		
+000006C9	survey	unique_chain	0	2		
+000009E6	survey	sole_variant,unique_chain	0	2	CHANGECG:gal:WAIT:2!:timed	000009E6:11:717
+00000A30	survey	unique_chain	0	2		
+00000AAC	survey	unique_chain	0	2		
+00000C81	survey	unique_chain	0	2		
+00000CCA	survey	unique_chain	0	2		
+00000E31	survey	unique_chain	0	2		
+00000E95	survey	unique_chain	0	2		
+00000EC7	survey	unique_chain	0	2		
+00000FB7	survey	unique_chain	0	2		
+00001092	survey	unique_chain	0	2		
+000010AA	survey	sole_variant,unique_chain	0	2	DELETECG:30:instant	000010AA:11:6841
+0000125E	survey	unique_chain	0	2		
+0000130D	survey	unique_chain	0	2		
+00001792	extra	interaction,unique_chain	0	2		
+00001807	extra	unique_chain	0	2		
+0000182A	extra	unique_chain	0	2		
+0000191C	survey	unique_chain	0	2		
+000019E9	extra	unique_chain	0	2		
+00001D40	extra	unique_chain	0	2		
+0000202C	extra	unique_chain	0	2		
+000020FC	extra	unique_chain	0	2		
+0000210E	extra	unique_chain	0	2		
+00002268	extra	sole_variant,unique_chain	0	2	PLAYMOVIE:256:WAIT:TRUE:255	00002268:8:2482
+0000243F	survey	unique_chain	0	2		
+00002478	survey	unique_chain	0	2		
+00000522	survey	unique_chain	0	1		
+00000682	survey	sole_variant,unique_chain	0	1	CHANGECG:gal:WAIT:4!:timed	00000682:11:463
+000006B2	survey	unique_chain	0	1		
+00000761	survey	unique_chain	0	1		
+000007EA	survey	unique_chain	0	1		
+0000092D	survey	unique_chain	0	1		
+00000989	survey	unique_chain	0	1		
+000009A0	survey	unique_chain	0	1		
+00000A7C	survey	unique_chain	0	1		
+00000B3F	survey	unique_chain	0	1		
+00000BD6	survey	sole_variant,unique_chain	0	1	PLAYMOVIE:281:NORMAL:FALSE:50	00000BD6:19:0
+00000BED	survey	unique_chain	0	1		
+00000CE3	survey	unique_chain	0	1		
+00000D29	survey	unique_chain	0	1		
+00000D71	survey	unique_chain	0	1		
+00000D89	survey	unique_chain	0	1		
+00000DD1	survey	unique_chain	0	1		
+00000F9F	survey	unique_chain	0	1		
+00001039	extra	unique_chain	0	1		
+00001124	survey	unique_chain	0	1		
+00001154	survey	unique_chain	0	1		
+0000119C	survey	unique_chain	0	1		
+000011B4	survey	unique_chain	0	1		
+0000127A	survey	unique_chain	0	1		
+00001385	survey	unique_chain	0	1		
+000013B5	survey	unique_chain	0	1		
+0000148E	survey	unique_chain	0	1		
+000014A5	survey	unique_chain	0	1		
+0000154E	survey	unique_chain	0	1		
+000016AE	survey	unique_chain	0	1		
+00001830	extra	unique_chain	0	1		
+00001835	extra	unique_chain	0	1		
+00001854	extra	unique_chain	0	1		
+00001A5C	extra	unique_chain	0	1		
+00001A65	extra	unique_chain	0	1		
+00001AC1	survey	unique_chain	0	1		
+00001B76	survey	unique_chain	0	1		
+00001B81	extra	unique_chain	0	1		
+00001BBA	extra	unique_chain	0	1		
+00001BCE	extra	unique_chain	0	1		
+00001C12	extra	unique_chain	0	1		
+00001E41	survey	unique_chain	0	1		
+00001EFF	survey	unique_chain	0	1		
+0000201F	extra	unique_chain	0	1		
+00002057	extra	unique_chain	0	1		
+0000209C	extra	unique_chain	0	1		
+000020A8	extra	unique_chain	0	1		
+0000215E	extra	unique_chain	0	1		
+000021AB	extra	unique_chain	0	1		
+000021B1	extra	unique_chain	0	1		
+000021C9	extra	unique_chain	0	1		
+000021CF	extra	unique_chain	0	1		
+00002306	extra	unique_chain	0	1		
+00002464	survey	unique_chain	0	1		
+000007A5	survey	sole_variant	0	0	CREATECG:gal:WAIT:20:timed	000007A5:8:4824
+0000170A	extra	sole_variant	0	0	DELETECG:24:timed	0000170A:8:36
+0000176E	extra	interaction	0	0		
+000017A5	extra	interaction	0	0		
+000017B6	extra	interaction	0	0		
+0000180D	extra	interaction	0	0		
+00001923	other	no_target	0	0		
+00001973	extra	interaction	0	0		
+0000198D	extra	interaction	0	0		
+000019C5	extra	interaction	0	0		
+000019DD	other	no_target	0	0		
+00001AC7	extra	interaction	0	0		
+00001AD8	extra	interaction	0	0		
+00001AF3	extra	interaction	0	0		
+00001B3B	extra	interaction	0	0		
+00001B47	extra	interaction	0	0		
+00001C43	extra	interaction	0	0		
+00001C68	extra	interaction	0	0		
+00001C7B	extra	interaction	0	0		
+00001EA4	extra	interaction	0	0		
+00001EB4	extra	interaction	0	0		
+00001F8A	other	no_target	0	0		
+00001FE4	other	no_target	0	0		
+00002496	other	no_target	0	0		
+S9178	other	invalid_target	0	0		
+S9215	other	invalid_target	0	0		

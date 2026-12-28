@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../LiveMaker.Core/LiveMaker.Core.csproj" />
+    <ProjectReference Include="../LiveMaker.Media/LiveMaker.Media.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Raylib-cs" />
+    <InternalsVisibleTo Include="LiveMaker.Player.Tests" />
+    <InternalsVisibleTo Include="LiveMaker.SnapshotProbe" />
+  </ItemGroup>
+</Project>

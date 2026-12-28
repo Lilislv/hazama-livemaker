@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>四月一日妖花 — объём японского текста</title>
+<style>
+:root { --bg:#141217; --card:#1d1a22; --line:#2c2733; --text:#ece6f2; --muted:#9a90a8; --accent:#d2335c; --accent2:#f0a33c; }
+* { box-sizing:border-box }
+body { margin:0; background:radial-gradient(1200px 600px at 10% -10%, #3a1020 0, transparent 60%), var(--bg);
+  color:var(--text); font:15px/1.5 "Segoe UI", "Yu Gothic UI", system-ui, sans-serif; }
+main { max-width:1060px; margin:0 auto; padding:40px 24px 64px }
+h1 { font-size:30px; margin:0 0 4px; letter-spacing:.02em }
+h1 small { color:var(--muted); font-size:15px; font-weight:400; margin-left:8px }
+.sub { color:var(--muted); margin:0 0 28px }
+.kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:14px; margin-bottom:30px }
+.kpi { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px 18px }
+.kpi b { display:block; font-size:28px; font-variant-numeric:tabular-nums; color:#fff }
+.kpi span { color:var(--muted); font-size:13px }
+.kpi.main { border-color:#5a2033; background:linear-gradient(135deg,#2a1520,#1d1a22) }
+section { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:22px 22px 14px; margin-bottom:22px }
+h2 { margin:0 0 4px; font-size:19px }
+h2 + p { color:var(--muted); margin:0 0 14px; font-size:13.5px }
+table { width:100%; border-collapse:collapse }
+th { text-align:left; color:var(--muted); font-weight:500; font-size:12.5px; padding:6px 8px; border-bottom:1px solid var(--line) }
+td { padding:8px; border-bottom:1px solid var(--line); vertical-align:middle }
+tr:last-child td { border-bottom:0 }
+.num { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap }
+.big { font-weight:600; color:#fff }
+.muted { color:var(--muted) }
+.bar { height:8px; background:#2a2531; border-radius:5px; overflow:hidden; min-width:120px }
+.bar span { display:block; height:100%; background:linear-gradient(90deg,var(--accent),var(--accent2)); border-radius:5px }
+.arcname { font-weight:600 }
+.spoiler { background:#2a2531; border:1px dashed #4a4156; color:var(--muted); border-radius:8px; padding:3px 10px;
+  font:inherit; font-size:13.5px; cursor:pointer }
+.spoiler .hidden { display:none }
+.spoiler.open { background:transparent; border-color:transparent; color:var(--text); font-weight:600; padding:0 }
+.spoiler.open .hidden { display:inline }
+.spoiler.open .cover { display:none }
+.notes { color:var(--muted); font-size:13px }
+.notes li { margin:4px 0 }
+code { background:#2a2531; padding:1px 5px; border-radius:5px }
+</style></head><body><main>
+<h1>四月一日妖花 <small>объём японского текста</small></h1>
+<p class="sub">Символы считаются как в txthk (<code>helpers.ts</code>, <code>calculateStats</code>): только буквы и цифры
+<code>\p{L}\p{N}</code>, без пробелов и знаков препинания. Названия арок, кроме первой, скрыты под спойлер.</p>
+
+<div class="kpis">
+<div class="kpi main"><b>1 533 709</b><span>сюжет + референсы + 事典</span></div>
+<div class="kpi"><b>1 226 760</b><span>сюжет (206 глав)</span></div>
+<div class="kpi"><b>187 567</b><span>референсы</span></div>
+<div class="kpi"><b>119 382</b><span>事典</span></div>
+</div>
+
+<section><h2>Сюжет по аркам</h2>
+<p>Текст сценариев (окно сообщений). «Точно» — доля символов, посчитанная по самим скриптам; остальное — оценка по
+игровому счётчику (×0.81) для глав, которых нет в таблице запуска.</p>
+<table><tr><th class="num">#</th><th>Арка</th><th class="num">Глав</th><th class="num">Символов</th><th></th><th class="num">Точно</th></tr>
+<tr><td class="num">1</td><td><span class="arcname">呪殺編</span></td><td class="num">41</td>
+<td class="num big">151 071</td><td><div class="bar"><span style="width:40.8%"></span></div></td>
+<td class="num muted">100%</td></tr><tr><td class="num">2</td><td><button class="spoiler" onclick="this.classList.toggle('open')" title="Показать название"><span class="hidden">明徴編</span><span class="cover">Арка 2 · спойлер</span></button></td><td class="num">17</td>
+<td class="num big">72 783</td><td><div class="bar"><span style="width:19.6%"></span></div></td>
+<td class="num muted">100%</td></tr><tr><td class="num">3</td><td><button class="spoiler" onclick="this.classList.toggle('open')" title="Показать название"><span class="hidden">詫言編</span><span class="cover">Арка 3 · спойлер</span></button></td><td class="num">17</td>
+<td class="num big">63 041</td><td><div class="bar"><span style="width:17.0%"></span></div></td>
+<td class="num muted">100%</td></tr><tr><td class="num">4</td><td><button class="spoiler" onclick="this.classList.toggle('open')" title="Показать название"><span class="hidden">死月編</span><span class="cover">Арка 4 · спойлер</span></button></td><td class="num">55</td>
+<td class="num big">250 972</td><td><div class="bar"><span style="width:67.7%"></span></div></td>
+<td class="num muted">100%</td></tr><tr><td class="num">5</td><td><button class="spoiler" onclick="this.classList.toggle('open')" title="Показать название"><span class="hidden">最後の声編</span><span class="cover">Арка 5 · спойлер</span></button></td><td class="num">11</td>
+<td class="num big">41 971</td><td><div class="bar"><span style="width:11.3%"></span></div></td>
+<td class="num muted">100%</td></tr><tr><td class="num">6</td><td><button class="spoiler" onclick="this.classList.toggle('open')" title="Показать название"><span class="hidden">真・呪殺編</span><span class="cover">Арка 6 · спойлер</span></button></td><td class="num">7</td>
+<td class="num big">370 708</td><td><div class="bar"><span style="width:100.0%"></span></div></td>
+<td class="num muted">88%</td></tr><tr><td class="num">7</td><td><button class="spoiler" onclick="this.classList.toggle('open')" title="Показать название"><span class="hidden">真・明徴編</span><span class="cover">Арка 7 · спойлер</span></button></td><td class="num">2</td>
+<td class="num big">2 158</td><td><div class="bar"><span style="width:0.6%"></span></div></td>
+<td class="num muted">100%</td></tr><tr><td class="num">8</td><td><button class="spoiler" onclick="this.classList.toggle('open')" title="Показать название"><span class="hidden">エデンの桜編</span><span class="cover">Арка 8 · спойлер</span></button></td><td class="num">53</td>
+<td class="num big">265 338</td><td><div class="bar"><span style="width:71.6%"></span></div></td>
+<td class="num muted">100%</td></tr><tr><td class="num">9</td><td><button class="spoiler" onclick="this.classList.toggle('open')" title="Показать название"><span class="hidden">永劫回帰編</span><span class="cover">Арка 9 · спойлер</span></button></td><td class="num">3</td>
+<td class="num big">8 718</td><td><div class="bar"><span style="width:2.4%"></span></div></td>
+<td class="num muted">35%</td></tr>
+<tr><td></td><td class="big">Всего</td><td class="num big">206</td><td class="num big">1 226 760</td><td></td>
+<td class="num muted">96%</td></tr></table></section>
+
+<section><h2>Референсы</h2>
+<p>«Сценой» читаются материалы типов シナリオ и 外伝 — у них свой текст в окне сообщений. В остальных текст напечатан
+на картинке (данные из базы <code>doc-text</code>: 214 страниц, 14 выверены вручную, остальное OCR).</p>
+<table><tr><th>Тип</th><th class="num">Материалов</th><th class="num">Читаются сценой</th><th class="num">Текст сцен</th><th class="num">Текст на картинках</th></tr>
+<tr><td>オブジェクト</td><td class="num">87</td>
+<td class="num">—</td><td class="num">—</td>
+<td class="num">35 327</td></tr><tr><td>シナリオ</td><td class="num">127</td>
+<td class="num">127</td><td class="num">83 875</td>
+<td class="num">1 337</td></tr><tr><td>書簡</td><td class="num">30</td>
+<td class="num">—</td><td class="num">—</td>
+<td class="num">4 042</td></tr><tr><td>レポート</td><td class="num">28</td>
+<td class="num">—</td><td class="num">—</td>
+<td class="num">7 439</td></tr><tr><td>外伝</td><td class="num">25</td>
+<td class="num">25</td><td class="num">33 480</td>
+<td class="num">—</td></tr>
+<tr><td>Описания материалов и точек</td><td></td><td></td><td></td><td class="num">22 067</td></tr>
+<tr><td class="big">Всего</td><td></td><td></td><td class="num big">117 355</td><td class="num big">70 212</td></tr></table></section>
+
+<section><h2>事典</h2><p>Описания в словаре игры.</p>
+<table><tr><th>Раздел</th><th class="num">Записей</th><th class="num">Символов</th><th></th></tr><tr><td>人物</td><td class="num">439</td><td class="num">54 458</td><td><div class="bar"><span style="width:100.0%"></span></div></td></tr><tr><td>出来事</td><td class="num">57</td><td class="num">15 303</td><td><div class="bar"><span style="width:28.1%"></span></div></td></tr><tr><td>場所</td><td class="num">84</td><td class="num">20 058</td><td><div class="bar"><span style="width:36.8%"></span></div></td></tr><tr><td>物・概念</td><td class="num">61</td><td class="num">21 272</td><td><div class="bar"><span style="width:39.1%"></span></div></td></tr><tr><td>ワード（リンク）</td><td class="num">162</td><td class="num">8 291</td><td><div class="bar"><span style="width:15.2%"></span></div></td></tr>
+<tr><td class="big">Всего</td><td></td><td class="num big">119 382</td><td></td></tr></table></section>
+
+<section><h2>Для справки</h2><p>Не входит в итог выше.</p>
+<table><tr><th>Что</th><th class="num">Символов</th></tr>
+<tr><td>雑談 (разговоры)</td><td class="num">233 045</td></tr>
+<tr><td>実況 (комментарии к главам)</td><td class="num">67 063</td></tr>
+<tr><td>あらすじ (краткое содержание)</td><td class="num">26 363</td></tr>
+<tr><td>Текст в скриптах вне глав и референсов (115 скриптов: обучение, системные сцены, непройденные ветки)</td><td class="num">86 514</td></tr></table></section>
+
+<section><h2>Как считалось</h2><ul class="notes">
+<li>Скрипты главы взяты из таблицы запуска глав в самой игре (<code>選択シナリオ</code> → скрипт главы) плюс все сцены,
+которые они вызывают, включая все ветки развилок: точно посчитано 204 глав из 206.
+Оставшиеся оценены по игровому счётчику главы × 0.805 (медианное отношение «helpers.ts / счётчик» по точным главам).</li>
+<li>Арка главы — поле <code>解禁編</code> игры (в какой арке глава открывается). Короткие арки действительно короткие
+по самой игре: их главы маленькие и по скриптам, и по игровому счётчику.</li>
+<li>Каждый скрипт считается один раз: общий для нескольких глав отдаётся самой конкретной главе.
+Общие системные скрипты (запуск, начало/конец главы, окно сообщений) не считаются сюжетом.</li>
+<li>Текст на картинках — OCR, точность ±несколько процентов.</li>
+</ul></section>
+</main></body></html>

@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <InternalsVisibleTo Include="LiveMaker.Tests" />
+    <InternalsVisibleTo Include="LiveMaker.Player" />
+    <InternalsVisibleTo Include="LiveMaker.SnapshotProbe" />
+    <PackageReference Include="StbImageSharp" />
+    <PackageReference Include="StbImageWriteSharp" />
+  </ItemGroup>
+  <!-- Only the Player is published with Native AOT. The CLI's offline kit builders use reflection-based JSON. -->
+  <ItemGroup Condition="'$(PublishAot)' == 'true'">
+    <Compile Remove="Verification/**/*.cs" />
+  </ItemGroup>
+</Project>
